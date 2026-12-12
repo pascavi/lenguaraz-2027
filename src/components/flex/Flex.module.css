@@ -1,0 +1,681 @@
+/* Direction classes */
+
+.dir-row {
+	display: flex;
+	width: 100%;
+	flex-direction: row;
+}
+.dir-column {
+	display: flex;
+	width: 100%;
+	flex-direction: column;
+}
+.dir-row-reverse {
+	display: flex;
+	width: 100%;
+	flex-direction: row-reverse;
+}
+.dir-column-reverse {
+	display: flex;
+	width: 100%;
+	flex-direction: column-reverse;
+}
+
+/* Align classes */
+
+.align-start {
+	align-items: flex-start;
+}
+.align-center {
+	align-items: center;
+}
+.align-end {
+	align-items: flex-end;
+}
+.align-stretch {
+	align-items: stretch;
+}
+
+/* Justify classes */
+
+.justify-start {
+	justify-content: flex-start;
+}
+.justify-center {
+	justify-content: center;
+}
+.justify-end {
+	justify-content: flex-end;
+}
+.justify-between {
+	justify-content: space-between;
+}
+.justify-around {
+	justify-content: space-around;
+}
+
+/* Gap classes */
+
+.gap-0 {
+	gap: 0;
+}
+.gap-4 {
+	gap: 0.4rem;
+}
+.gap-8 {
+	gap: 0.8rem;
+}
+.gap-12 {
+	gap: 1.2rem;
+}
+.gap-16 {
+	gap: 1.6rem;
+}
+.gap-20 {
+	gap: 2rem;
+}
+.gap-24 {
+	gap: 2.4rem;
+}
+.gap-32 {
+	gap: 3.2rem;
+}
+.gap-36 {
+	gap: 3.6rem;
+}
+.gap-40 {
+	gap: 4rem;
+}
+.gap-48 {
+	gap: 4.8rem;
+}
+.gap-56 {
+	gap: 5.6rem;
+}
+.gap-60 {
+	gap: 6rem;
+}
+.gap-64 {
+	gap: 6.4rem;
+}
+.gap-72 {
+	gap: 7.2rem;
+}
+.gap-80 {
+	gap: 8rem;
+}
+
+/* Flex  classes */
+.grow-0 {
+	flex: 0;
+}
+.grow-1 {
+	flex: 1;
+}
+.wrap {
+	flex-wrap: wrap;
+}
+
+/* Responsive classes */
+
+@media (min-width: 640px) {
+	.dir-row-for-md {
+		flex-direction: row;
+	}
+	.dir-column-for-md {
+		flex-direction: column;
+	}
+	.dir-row-reverse-for-md {
+		flex-direction: row-reverse;
+	}
+	.dir-column-reverse-for-md {
+		flex-direction: column-reverse;
+	}
+	.align-start-for-md {
+		align-items: flex-start;
+	}
+	.align-center-for-md {
+		align-items: center;
+	}
+	.align-end-for-md {
+		align-items: flex-end;
+	}
+	.align-stretch-for-md {
+		align-items: stretch;
+	}
+
+	.gap-0-for-md {
+		gap: 0;
+	}
+	.gap-4-for-md {
+		gap: 0.4rem;
+	}
+	.gap-8-for-md {
+		gap: 0.8rem;
+	}
+	.gap-12-for-md {
+		gap: 1.2rem;
+	}
+	.gap-16-for-md {
+		gap: 1.6rem;
+	}
+	.gap-20-for-md {
+		gap: 2rem;
+	}
+	.gap-24-for-md {
+		gap: 2.4rem;
+	}
+	.gap-32-for-md {
+		gap: 3.2rem;
+	}
+	.gap-36-for-md {
+		gap: 3.6rem;
+	}
+	.gap-40-for-md {
+		gap: 4rem;
+	}
+	.gap-48-for-md {
+		gap: 4.8rem;
+	}
+	.gap-56-for-md {
+		gap: 5.6rem;
+	}
+	.gap-60-for-md {
+		gap: 6rem;
+	}
+	.gap-64-for-md {
+		gap: 6.4rem;
+	}
+	.gap-72-for-md {
+		gap: 7.2rem;
+	}
+	.gap-80-for-md {
+		gap: 8rem;
+	}
+
+	.justify-start-for-md {
+		justify-content: flex-start;
+	}
+	.justify-center-for-md {
+		justify-content: center;
+	}
+	.justify-end-for-md {
+		justify-content: flex-end;
+	}
+	.justify-between-for-md {
+		justify-content: space-between;
+	}
+	.justify-around-for-md {
+		justify-content: space-around;
+	}
+}
+
+@media (min-width: 1024px) {
+	.dir-row-for-lg {
+		flex-direction: row;
+	}
+	.dir-column-for-lg {
+		flex-direction: column;
+	}
+	.dir-row-reverse-for-lg {
+		flex-direction: row-reverse;
+	}
+	.dir-column-reverse-for-lg {
+		flex-direction: column-reverse;
+	}
+	.align-start-for-lg {
+		align-items: flex-start;
+	}
+	.align-center-for-lg {
+		align-items: center;
+	}
+	.align-end-for-lg {
+		align-items: flex-end;
+	}
+	.align-stretch-for-lg {
+		align-items: stretch;
+	}
+
+	.gap-0-for-lg {
+		gap: 0;
+	}
+	.gap-4-for-lg {
+		gap: 0.4rem;
+	}
+	.gap-8-for-lg {
+		gap: 0.8rem;
+	}
+	.gap-12-for-lg {
+		gap: 1.2rem;
+	}
+	.gap-16-for-lg {
+		gap: 1.6rem;
+	}
+	.gap-20-for-lg {
+		gap: 2rem;
+	}
+	.gap-24-for-lg {
+		gap: 2.4rem;
+	}
+	.gap-32-for-lg {
+		gap: 3.2rem;
+	}
+	.gap-36-for-lg {
+		gap: 3.6rem;
+	}
+	.gap-40-for-lg {
+		gap: 4rem;
+	}
+	.gap-48-for-lg {
+		gap: 4.8rem;
+	}
+	.gap-56-for-lg {
+		gap: 5.6rem;
+	}
+	.gap-60-for-lg {
+		gap: 6rem;
+	}
+	.gap-64-for-lg {
+		gap: 6.4rem;
+	}
+	.gap-72-for-lg {
+		gap: 7.2rem;
+	}
+	.gap-80-for-lg {
+		gap: 8rem;
+	}
+	.justify-start-for-lg {
+		justify-content: flex-start;
+	}
+	.justify-center-for-lg {
+		justify-content: center;
+	}
+	.justify-end-for-lg {
+		justify-content: flex-end;
+	}
+	.justify-between-for-lg {
+		justify-content: space-between;
+	}
+	.justify-around-for-lg {
+		justify-content: space-around;
+	}
+}
+
+@media (min-width: 1276px) {
+	.dir-row-for-xl {
+		flex-direction: row;
+	}
+	.dir-column-for-xl {
+		flex-direction: column;
+	}
+	.dir-row-reverse-for-xl {
+		flex-direction: row-reverse;
+	}
+	.dir-column-reverse-for-xl {
+		flex-direction: column-reverse;
+	}
+	.align-start-for-xl {
+		align-items: flex-start;
+	}
+	.align-center-for-xl {
+		align-items: center;
+	}
+	.align-end-for-xl {
+		align-items: flex-end;
+	}
+	.align-stretch-for-xl {
+		align-items: stretch;
+	}
+
+	.gap-0-for-xl {
+		gap: 0;
+	}
+	.gap-4-for-xl {
+		gap: 0.4rem;
+	}
+	.gap-8-for-xl {
+		gap: 0.8rem;
+	}
+	.gap-12-for-xl {
+		gap: 1.2rem;
+	}
+	.gap-16-for-xl {
+		gap: 1.6rem;
+	}
+	.gap-20-for-xl {
+		gap: 2rem;
+	}
+	.gap-24-for-xl {
+		gap: 2.4rem;
+	}
+	.gap-32-for-xl {
+		gap: 3.2rem;
+	}
+	.gap-36-for-xl {
+		gap: 3.6rem;
+	}
+	.gap-40-for-xl {
+		gap: 4rem;
+	}
+	.gap-48-for-xl {
+		gap: 4.8rem;
+	}
+	.gap-56-for-xl {
+		gap: 5.6rem;
+	}
+	.gap-60-for-xl {
+		gap: 6rem;
+	}
+	.gap-64-for-xl {
+		gap: 6.4rem;
+	}
+	.gap-72-for-xl {
+		gap: 7.2rem;
+	}
+	.gap-80-for-xl {
+		gap: 8rem;
+	}
+
+	.justify-start-for-xl {
+		justify-content: flex-start;
+	}
+	.justify-center-for-xl {
+		justify-content: center;
+	}
+	.justify-end-for-xl {
+		justify-content: flex-end;
+	}
+	.justify-between-for-xl {
+		justify-content: space-between;
+	}
+	.justify-around-for-xl {
+		justify-content: space-around;
+	}
+}
+
+@media (min-width: 1536px) {
+	.dir-row-for-xxl {
+		flex-direction: row;
+	}
+	.dir-column-for-xxl {
+		flex-direction: column;
+	}
+	.dir-row-reverse-for-xxl {
+		flex-direction: row-reverse;
+	}
+	.dir-column-reverse-for-xxl {
+		flex-direction: column-reverse;
+	}
+	.align-start-for-xxl {
+		align-items: flex-start;
+	}
+	.align-center-for-xxl {
+		align-items: center;
+	}
+	.align-end-for-xxl {
+		align-items: flex-end;
+	}
+	.align-stretch-for-xxl {
+		align-items: stretch;
+	}
+
+	.gap-0-for-xxl {
+		gap: 0;
+	}
+	.gap-4-for-xxl {
+		gap: 0.4rem;
+	}
+	.gap-8-for-xxl {
+		gap: 0.8rem;
+	}
+	.gap-12-for-xxl {
+		gap: 1.2rem;
+	}
+	.gap-16-for-xxl {
+		gap: 1.6rem;
+	}
+	.gap-20-for-xxl {
+		gap: 2rem;
+	}
+	.gap-24-for-xxl {
+		gap: 2.4rem;
+	}
+	.gap-32-for-xxl {
+		gap: 3.2rem;
+	}
+	.gap-36-for-xxl {
+		gap: 3.6rem;
+	}
+	.gap-40-for-xxl {
+		gap: 4rem;
+	}
+	.gap-48-for-xxl {
+		gap: 4.8rem;
+	}
+	.gap-56-for-xxl {
+		gap: 5.6rem;
+	}
+	.gap-60-for-xxl {
+		gap: 6rem;
+	}
+	.gap-64-for-xxl {
+		gap: 6.4rem;
+	}
+	.gap-72-for-xxl {
+		gap: 7.2rem;
+	}
+	.gap-80-for-xxl {
+		gap: 8rem;
+	}
+
+	.justify-start-for-xxl {
+		justify-content: flex-start;
+	}
+	.justify-center-for-xxl {
+		justify-content: center;
+	}
+	.justify-end-for-xxl {
+		justify-content: flex-end;
+	}
+	.justify-between-for-xxl {
+		justify-content: space-between;
+	}
+	.justify-around-for-xxl {
+		justify-content: space-around;
+	}
+}
+
+/* Basis classes - 12 column grid */
+
+.cols-1 {
+	flex-basis: calc(100% / 12 * 1);
+}
+.cols-2 {
+	flex-basis: calc(100% / 12 * 2);
+}
+.cols-3 {
+	flex-basis: calc(100% / 12 * 3);
+}
+.cols-4 {
+	flex-basis: calc(100% / 12 * 4);
+}
+.cols-5 {
+	flex-basis: calc(100% / 12 * 5);
+}
+.cols-6 {
+	flex-basis: calc(100% / 12 * 6);
+}
+.cols-7 {
+	flex-basis: calc(100% / 12 * 7);
+}
+.cols-8 {
+	flex-basis: calc(100% / 12 * 8);
+}
+.cols-9 {
+	flex-basis: calc(100% / 12 * 9);
+}
+.cols-10 {
+	flex-basis: calc(100% / 12 * 10);
+}
+.cols-11 {
+	flex-basis: calc(100% / 12 * 11);
+}
+.cols-12 {
+	flex-basis: 100%;
+}
+
+@media (min-width: 640px) {
+	.cols-1-for-md {
+		flex-basis: calc(100% / 12 * 1);
+	}
+	.cols-2-for-md {
+		flex-basis: calc(100% / 12 * 2);
+	}
+	.cols-3-for-md {
+		flex-basis: calc(100% / 12 * 3);
+	}
+	.cols-4-for-md {
+		flex-basis: calc(100% / 12 * 4);
+	}
+	.cols-5-for-md {
+		flex-basis: calc(100% / 12 * 5);
+	}
+	.cols-6-for-md {
+		flex-basis: calc(100% / 12 * 6);
+	}
+	.cols-7-for-md {
+		flex-basis: calc(100% / 12 * 7);
+	}
+	.cols-8-for-md {
+		flex-basis: calc(100% / 12 * 8);
+	}
+	.cols-9-for-md {
+		flex-basis: calc(100% / 12 * 9);
+	}
+	.cols-10-for-md {
+		flex-basis: calc(100% / 12 * 10);
+	}
+	.cols-11-for-md {
+		flex-basis: calc(100% / 12 * 11);
+	}
+	.cols-12-for-md {
+		flex-basis: 100%;
+	}
+}
+
+@media (min-width: 1024px) {
+	.cols-1-for-lg {
+		flex-basis: calc(100% / 12 * 1);
+	}
+	.cols-2-for-lg {
+		flex-basis: calc(100% / 12 * 2);
+	}
+	.cols-3-for-lg {
+		flex-basis: calc(100% / 12 * 3);
+	}
+	.cols-4-for-lg {
+		flex-basis: calc(100% / 12 * 4);
+	}
+	.cols-5-for-lg {
+		flex-basis: calc(100% / 12 * 5);
+	}
+	.cols-6-for-lg {
+		flex-basis: calc(100% / 12 * 6);
+	}
+	.cols-7-for-lg {
+		flex-basis: calc(100% / 12 * 7);
+	}
+	.cols-8-for-lg {
+		flex-basis: calc(100% / 12 * 8);
+	}
+	.cols-9-for-lg {
+		flex-basis: calc(100% / 12 * 9);
+	}
+	.cols-10-for-lg {
+		flex-basis: calc(100% / 12 * 10);
+	}
+	.cols-11-for-lg {
+		flex-basis: calc(100% / 12 * 11);
+	}
+	.cols-12-for-lg {
+		flex-basis: 100%;
+	}
+}
+
+@media (min-width: 1276px) {
+	.cols-1-for-xl {
+		flex-basis: calc(100% / 12 * 1);
+	}
+	.cols-2-for-xl {
+		flex-basis: calc(100% / 12 * 2);
+	}
+	.cols-3-for-xl {
+		flex-basis: calc(100% / 12 * 3);
+	}
+	.cols-4-for-xl {
+		flex-basis: calc(100% / 12 * 4);
+	}
+	.cols-5-for-xl {
+		flex-basis: calc(100% / 12 * 5);
+	}
+	.cols-6-for-xl {
+		flex-basis: calc(100% / 12 * 6);
+	}
+	.cols-7-for-xl {
+		flex-basis: calc(100% / 12 * 7);
+	}
+	.cols-8-for-xl {
+		flex-basis: calc(100% / 12 * 8);
+	}
+	.cols-9-for-xl {
+		flex-basis: calc(100% / 12 * 9);
+	}
+	.cols-10-for-xl {
+		flex-basis: calc(100% / 12 * 10);
+	}
+	.cols-11-for-xl {
+		flex-basis: calc(100% / 12 * 11);
+	}
+	.cols-12-for-xl {
+		flex-basis: 100%;
+	}
+}
+
+@media (min-width: 1536px) {
+	.cols-1-for-xxl {
+		flex-basis: calc(100% / 12 * 1);
+	}
+	.cols-2-for-xxl {
+		flex-basis: calc(100% / 12 * 2);
+	}
+	.cols-3-for-xxl {
+		flex-basis: calc(100% / 12 * 3);
+	}
+	.cols-4-for-xxl {
+		flex-basis: calc(100% / 12 * 4);
+	}
+	.cols-5-for-xxl {
+		flex-basis: calc(100% / 12 * 5);
+	}
+	.cols-6-for-xxl {
+		flex-basis: calc(100% / 12 * 6);
+	}
+	.cols-7-for-xxl {
+		flex-basis: calc(100% / 12 * 7);
+	}
+	.cols-8-for-xxl {
+		flex-basis: calc(100% / 12 * 8);
+	}
+	.cols-9-for-xxl {
+		flex-basis: calc(100% / 12 * 9);
+	}
+	.cols-10-for-xxl {
+		flex-basis: calc(100% / 12 * 10);
+	}
+	.cols-11-for-xxl {
+		flex-basis: calc(100% / 12 * 11);
+	}
+	.cols-12-for-xxl {
+		flex-basis: 100%;
+	}
+}

@@ -1,16 +1,17 @@
 .logo {
-  max-width: 50rem;
-  svg {
-    aspect-ratio: 1 / 0.347;
-    display: block;
-  }
-  span {
-    clip: rect(0 0 0 0);
-    clip-path: inset(50%);
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    position: absolute;
-    white-space: nowrap;
-  }
+	max-width: 20rem;
+	svg {
+		aspect-ratio: 1 / 0.248;
+		display: block;
+		width: 100%;
+	}
+	span {
+		clip: rect(0 0 0 0);
+		clip-path: inset(50%);
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		position: absolute;
+		white-space: nowrap;
+	}
 }

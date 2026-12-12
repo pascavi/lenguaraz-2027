@@ -1,9 +1,80 @@
 const lg = {
-  body_font: {
-    family: { value: "{font.primary}" },
-  },
+	body_font: {
+		family: { value: "{font.family.primary}" }
+	},
+
+	title_font: {
+		family: { value: "{font.family.secondary}" }
+	},
+
+	text: {
+		xlarge: {
+			size: { value: { min: "{font.size.18}", max: "{font.size.24}" }, type: "fontSize" },
+			line_height: { value: "{font.line_height.large}", type: "fontSize" }
+		},
+		large: {
+			size: { value: "{font.size.18}", type: "fontSize" },
+			line_height: { value: "{font.line_height.large}", type: "fontSize" }
+		},
+		regular: {
+			size: { value: "{font.size.16}", type: "fontSize" },
+			line_height: { value: "{font.line_height.large}", type: "fontSize" }
+		},
+		small: {
+			size: { value: "{font.size.14}", type: "fontSize" },
+			line_height: { value: "{font.line_height.large}", type: "fontSize" }
+		},
+		tiny: {
+			size: { value: "{font.size.12}", type: "fontSize" },
+			line_height: { value: "{font.line_height.large}", type: "fontSize" }
+		}
+	},
+
+	heading: {
+		hero_title: {
+			size: { value: { min: "{font.size.32}", max: "{font.size.56}" } },
+			line_height: { value: "{font.line_height.small}" },
+			weight: { value: "{font.weight.bold}" }
+		},
+		page_title: {
+			size: { value: { min: "{font.size.32}", max: "{font.size.48}" } },
+			line_height: { value: "{font.line_height.medium}" },
+			weight: { value: "{font.weight.bold}" }
+		},
+		xlarge: {
+			size: { value: { min: "{font.size.28}", max: "{font.size.36}" } },
+			line_height: { value: "{font.line_height.medium}" },
+			weight: { value: "{font.weight.bold}" }
+		},
+		large: {
+			size: { value: { min: "{font.size.24}", max: "{font.size.32}" } },
+			line_height: { value: "{font.line_height.medium}" },
+			weight: { value: "{font.weight.bold}" }
+		},
+		medium: {
+			size: { value: { min: "{font.size.20}", max: "{font.size.24}" } },
+			line_height: { value: "{font.line_height.medium}" },
+			weight: { value: "{font.weight.bold}" }
+		},
+		small: {
+			size: { value: "{font.size.20}" },
+			line_height: { value: "{font.line_height.medium}" },
+			weight: { value: "{font.weight.bold}" }
+		},
+		xsmall: {
+			size: { value: "{font.size.16}" },
+			line_height: { value: "{font.line_height.medium}" },
+			weight: { value: "{font.weight.bold}" }
+		}
+	},
+	surface: {
+		vibrant: {
+			background: { value: "{color.primary.light}" },
+			foreground: { value: "{color.primary.base}" }
+		}
+	}
 };
 
 export default {
-  lg,
+	lg
 };
