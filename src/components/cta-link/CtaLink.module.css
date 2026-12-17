@@ -1,0 +1,27 @@
+.cta-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.8rem;
+	width: fit-content;
+	color: inherit;
+	font-family: var(--lg-body-font-family);
+	font-size: var(--lg-text-regular-size);
+	font-weight: 600;
+	line-height: 180%;
+	text-decoration: none;
+	/* text-transform: uppercase; */
+	border-bottom: 2px solid var(--lg-cta-primary);
+	white-space: nowrap;
+
+	&:hover .arrow {
+		right: -0.3rem;
+	}
+}
+
+.arrow {
+	flex: 0 0 auto;
+	color: var(--lg-cta-primary);
+	position: relative;
+	right: 0;
+	transition: all 0.3s ease;
+}

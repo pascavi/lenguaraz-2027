@@ -4,3 +4,4 @@ export * from "./logo/Logo";
 export * from "./icon/Icon";
 export * from "./icon/IconAsButton";
 export * from "./flex/Flex";
+export * from "./cta-link/CtaLink";

@@ -17,7 +17,6 @@
 }
 
 .inner {
-	min-height: 40rem;
 	padding: 0 2.4rem;
 }
 
@@ -37,7 +36,7 @@
 
 .birds {
 	img {
-		width: 24rem;
+		width: 20rem;
 	}
 }
 
@@ -51,16 +50,6 @@
 		font-weight: 700;
 	}
 
-	&::after {
-		content: "";
-		position: absolute;
-		left: -3.2rem;
-		top: 50%;
-		width: 3px;
-		height: 100%;
-		transform: translateY(-50%);
-		background-color: #e0d4c3;
-	}
 	ul {
 		list-style: none;
 	}
@@ -71,34 +60,13 @@
 }
 
 @media (min-width: 768px) {
-	.inner {
-		padding: 0 4.8rem;
-	}
-
 	.birds {
-		position: absolute;
-		right: 6rem;
 		img {
 			width: 24rem;
 		}
 	}
-}
-
-@media (min-width: 1024px) {
-	.inner {
-		min-height: 46rem;
-	}
-
 	.utility-nav {
 		display: block;
-	}
-
-	.birds {
-		right: 10rem;
-		top: -10rem;
-		img {
-			width: 26rem;
-		}
 	}
 	.burger {
 		display: none;
@@ -108,9 +76,39 @@
 	}
 }
 
+@media (min-width: 1024px) {
+	.inner {
+		min-height: 46rem;
+		padding: 0 4.8rem;
+	}
+
+	.utility-nav {
+		&::after {
+			content: "";
+			position: absolute;
+			left: -3.2rem;
+			top: 50%;
+			width: 3px;
+			height: 100%;
+			transform: translateY(-50%);
+			background-color: #e0d4c3;
+		}
+	}
+
+	.birds {
+		position: relative;
+		right: 10rem;
+		top: -3.2rem;
+		img {
+			width: 26rem;
+		}
+	}
+}
+
 @media (min-width: 1276px) {
 	.birds {
 		right: 12rem;
+		top: -3.2rem;
 		img {
 			width: 28rem;
 		}

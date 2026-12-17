@@ -72,6 +72,11 @@ const lg = {
 			background: { value: "{color.primary.light}" },
 			foreground: { value: "{color.primary.base}" }
 		}
+	},
+	cta: {
+		primary: {
+			value: "{color.primary.base}"
+		}
 	}
 };
 
