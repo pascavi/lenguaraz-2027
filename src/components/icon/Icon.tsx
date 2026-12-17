@@ -27,6 +27,6 @@ export function Icon(props: Props) {
 	);
 }
 
-export const ICON_CODENAMES = ["burger", "instagram", "bluesky", "facebook", "share", "location"] as const;
+export const ICON_CODENAMES = ["burger", "instagram", "bluesky", "facebook", "share", "location", "calendar"] as const;
 
 export type IconCodename = (typeof ICON_CODENAMES)[number];

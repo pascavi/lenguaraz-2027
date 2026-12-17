@@ -1,0 +1,56 @@
+import { Heading, Text, Flex, Icon } from "@/components";
+import styles from "./Highlights.module.css";
+
+export const Highlights = () => {
+	return (
+		<section className={styles.highlights} aria-label="Destacados">
+			<Flex className={styles.inner} gap={{ sm: 48, xl: 80 }} direction={{ sm: "column", md: "row" }} align="start">
+				<Flex gap={{ sm: 36, xl: 48 }} cols={{ sm: 8, lg: 9 }} direction={{ sm: "column", lg: "row" }}>
+					<Flex as="article" direction="column" gap={{ sm: 12, md: 24, xl: 36 }}>
+						<Heading as="h3" size="large">
+							El festival
+						</Heading>
+						<Text as="p" size="large">
+							<b>Lenguaraz</b> es un festival para celebrar la riqueza de las lenguas. Es un festival para disfrutar de la
+							literatura escrita más allá de nuestras fronteras, es un espacio para degustar jugosas conversaciones literarias,
+							dulces recitales y sabrosos debates.
+						</Text>
+					</Flex>
+					<Flex as="article" direction="column" gap={{ sm: 12, md: 24, l: 36 }}>
+						<Heading as="h3" size="large">
+							2ª Edición, le français
+						</Heading>
+						<Flex direction="column" gap="8">
+							<Text as="p" size="large">
+								Lenguaraz 2027 se celebrará del <b>7 al 9 de febrero</b> en el Museo de Bellas Artes de Murcia (MUBAM).
+							</Text>
+							<Text as="p" size="large">
+								Cada edición de Lenguaraz tiene una lengua como protagonista, esta segunda edición estará dedicada al{" "}
+								<b>francés</b>.
+							</Text>
+						</Flex>
+					</Flex>
+				</Flex>
+				<Flex cols={{ sm: 5, lg: 3 }} align={{ sm: "start", lg: "end" }}>
+					<Flex as="article" gap={{ sm: 16, lg: 24 }} className={styles["green-card"]} direction="column">
+						<Flex align="center" gap="8" flexWrap>
+							<Icon codename="calendar" size="24" />
+							<Text as="p" size="small">
+								Añádelo a tu agenda
+							</Text>
+						</Flex>
+
+						<Heading as="p" size="large" font="secondary">
+							6 al 9 de Feb.
+							<br />
+							en el MUBAM
+						</Heading>
+						<button type="button" className={styles["hollow-button"]}>
+							Cómo llegar
+						</button>
+					</Flex>
+				</Flex>
+			</Flex>
+		</section>
+	);
+};

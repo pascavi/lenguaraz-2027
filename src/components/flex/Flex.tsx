@@ -49,7 +49,7 @@ export function Flex(props: Props) {
 const BREAKPOINTS_SUFFIX = ["", "-for-md", "-for-lg", "-for-xl", ""];
 const getClassNamesForProp = (propName: string, propValue: any) => {
 	if (!propValue) return [];
-	const asArrayFromString = typeof propValue === "string" ? [propValue] : null;
+	const asArrayFromString = ["string", "number"].includes(typeof propValue) ? [propValue.toString()] : null;
 	const asArrayFromObj = [propValue.sm, propValue.md, propValue.lg, propValue.xl, propValue.xxl];
 	const asArray = Array.isArray(propValue) ? propValue : asArrayFromString || asArrayFromObj;
 	return asArray.map((value, i) => styles[`${propName}-${value}${BREAKPOINTS_SUFFIX[i]}`]).filter(Boolean);

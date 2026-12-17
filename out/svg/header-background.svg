@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="251.35416mm"
+   height="82.020828mm"
+   viewBox="0 0 251.35416 82.020828"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1">
+    <path
+       class="wave-peach"
+       d="M 0,82.02083 C 34.39583,44.97917 87.3125,42.33334 132.29166,52.91667 177.27083,63.5 209.02083,13.22917 251.35416,0 v 82.02083 z"
+       id="path1"
+       style="fill:#f4e1cf;stroke-width:0.264583" />
+    <path
+       class="wave-coral"
+       d="m 140.22916,82.02083 c 21.16667,-23.81249 52.91667,-15.87499 76.72917,-31.74999 15.875,-10.58334 26.45833,-7.9375 34.39583,-5.29167 v 37.04166 z"
+       id="path2"
+       style="opacity:0.45;fill:#e7968b;stroke-width:0.264583" />
+    <path
+       class="wave-sage"
+       d="M 201.08333,82.02083 C 211.66666,63.5 232.83333,55.5625 251.35416,37.04167 v 44.97916 z"
+       id="path3"
+       style="opacity:0.35;fill:#4e8072;stroke-width:0.264583" />
+  </g>
+</svg>

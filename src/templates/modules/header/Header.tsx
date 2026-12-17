@@ -5,33 +5,36 @@ export const Header = () => {
 	return (
 		<header className={styles.header}>
 			<div className={styles.container}>
-				<Flex direction="column" className={styles.inner} gap="72">
-					<Flex justify="between" align="center" className={styles.top}>
-						<Flex align="center" gap="80" flexGrow="1">
-							<div className={styles.logo}>
-								<Logo />
-							</div>
-							<nav className={styles.utilityNav} aria-label="Utility navigation">
-								<Flex as="ul" align="center" gap="16" className={styles.utilityList}>
-									<li>
-										<a href="#">El festival</a>
-									</li>
-									<li>
-										<a href="#">El programa</a>
-									</li>
-									<li>
-										<a href="#">Los libros</a>
-									</li>
-								</Flex>
-							</nav>
-						</Flex>
-						<Flex align="center" gap="24" aria-label="Social links" flexGrow="0">
-							<IconAsButton codename="facebook" size="24" aria-label="Facebook" />
-							<IconAsButton codename="instagram" size="24" aria-label="Instagram" />
-							<IconAsButton codename="share" size="24" aria-label="Share" />
+				<Flex direction="column" align="center" className={styles.inner} gap={{ sm: 40, lg: 72 }}>
+					<Flex justify="center" className={styles.another}>
+						<Flex justify="between" align="center" className={styles.top}>
+							<Flex align="center" gap="80" flexGrow="1">
+								<div className={styles.logo}>
+									<Logo />
+								</div>
+								<nav className={styles["utility-nav"]} aria-label="Menu">
+									<Flex as="ul" align="center" gap="24">
+										<li>
+											<a href="#">El festival</a>
+										</li>
+										<li>
+											<a href="#">El programa</a>
+										</li>
+										<li>
+											<a href="#">Los libros</a>
+										</li>
+									</Flex>
+								</nav>
+							</Flex>
+							<Flex align="center" gap="24" aria-label="En redes sociales" flexGrow="0" className={styles.social}>
+								<IconAsButton codename="facebook" size="24" aria-label="Facebook" />
+								<IconAsButton codename="instagram" size="24" aria-label="Instagram" />
+								<IconAsButton codename="share" size="24" aria-label="Compartir" />
+							</Flex>
+							<IconAsButton codename="burger" size="24" aria-label="Menú" className={styles.burger} />
 						</Flex>
 					</Flex>
-					<Flex justify="between" align="center" className={styles.bottom}>
+					<Flex justify="between" align="center" className={styles.bottom} direction={{ sm: "column", md: "row" }} gap="48">
 						<Flex direction="column" gap="8">
 							<Text transform="uppercase">Festival de literatura - Murcia</Text>
 							<Heading size="hero-title">
@@ -40,7 +43,7 @@ export const Header = () => {
 							</Heading>
 						</Flex>
 						<div className={styles.birds}>
-							<img src="/svg/birds.svg" alt="Birds" width="280" />
+							<img src="/svg/birds.svg" alt="Birds" />
 						</div>
 					</Flex>
 				</Flex>

@@ -2,10 +2,6 @@
 	color: var(--lg-heading-color-regular);
 }
 
-.heading b {
-	color: var(--lg-heading-color-accent);
-}
-
 .link {
 	&:hover {
 		text-decoration: underline;
@@ -64,4 +60,8 @@
 	font-size: var(--lg-heading-xsmall-size);
 	line-height: var(--lg-heading-xsmall-line-height);
 	font-weight: var(--lg-heading-xsmall-weight);
+}
+
+.secondary {
+	font-family: var(--lg-title-font-family);
 }

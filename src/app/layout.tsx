@@ -19,6 +19,7 @@ export default async function RootLayout({ children }: Props) {
 	return (
 		<html lang={lang}>
 			<head>
+				<meta name="robots" content="noindex, nofollow" />
 				<meta name="distribution" content={`v${process.env.VERSION}`} />
 				<link rel="preload" href={`/fonts/poppins.woff2`} {...linkProps} />
 				<link rel="preload" href={`/fonts/poppins-semibold.woff2`} {...linkProps} />

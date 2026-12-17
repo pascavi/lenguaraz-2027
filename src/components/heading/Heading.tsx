@@ -4,6 +4,7 @@ import styles from "./Heading.module.css";
 type Props = {
 	size?: "hero-title" | "page-title" | "xlarge" | "large" | "medium" | "small" | "xsmall";
 	as?: "strong" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6" | "p" | "span";
+	font?: "primary" | "secondary";
 	className?: string;
 	href?: string;
 	id?: string;
@@ -15,8 +16,9 @@ type Props = {
  * @param {Props} props - The props for the Heading component
  */
 export function Heading(props: Props) {
-	const { size = "large", children, as = "h2", className, href, id } = props;
-	const classNames = [styles.heading, styles[CLASSNAMES[size]], !href ? className : undefined].filter(Boolean).join(" ");
+	const { size = "large", children, as = "h2", font = "primary", className, href, id } = props;
+	const fontClassName = font === "secondary" ? styles.secondary : undefined;
+	const classNames = [styles.heading, styles[CLASSNAMES[size]], fontClassName, !href ? className : undefined].filter(Boolean).join(" ");
 
 	// Render the heading element
 	if (href) {
