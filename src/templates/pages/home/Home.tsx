@@ -1,4 +1,4 @@
-import { Header, Highlights } from "@/templates";
+import { Header, Highlights, InvitedAuthors } from "@/templates";
 import styles from "./Home.module.css";
 
 export const Home = () => {
@@ -6,6 +6,7 @@ export const Home = () => {
 		<main className={styles.main}>
 			<Header />
 			<Highlights />
+			<InvitedAuthors />
 		</main>
 	);
 };
