@@ -23,7 +23,7 @@
 }
 
 .green-card {
-	background-color: #dae8e2;
+	background-color: var(--lg-surface-cold-background);
 	border-radius: 16px;
 	padding: 2.4rem;
 	min-height: 20rem;
@@ -31,10 +31,10 @@
 }
 
 .hollow-button {
-	border: 2px solid #000;
+	border: 2px solid var(--lg-surface-cold-foreground);
 	border-radius: 999px;
 	background: transparent;
-	color: #000;
+	color: var(--lg-surface-cold-foreground);
 	font-family: var(--lg-body-font-family);
 	font-size: var(--lg-text-small-size);
 	font-weight: 600;
@@ -47,11 +47,11 @@
 }
 
 .hollow-button:hover {
-	border: 2px solid #fff;
-	background-color: #fff;
+	border: 2px solid var(--lg-surface-neutral-background);
+	background-color: var(--lg-surface-neutral-background);
 }
 
 .hollow-button:focus-visible {
-	outline: 2px solid #458a70;
+	outline: 2px solid var(--lg-stress-white);
 	outline-offset: 3px;
 }

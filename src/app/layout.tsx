@@ -23,7 +23,7 @@ export default async function RootLayout({ children }: Props) {
 				<meta name="distribution" content={`v${process.env.VERSION}`} />
 				<link rel="preload" href={`/fonts/poppins.woff2`} {...linkProps} />
 				<link rel="preload" href={`/fonts/poppins-semibold.woff2`} {...linkProps} />
-				<link rel="preload" href={`/fonts/faunces.woff2`} {...linkProps} />
+				<link rel="preload" href={`/fonts/fraunces.woff2`} {...linkProps} />
 				{/* <link rel="preload" href={`/fonts/blatant.woff2`} {...linkProps} /> */}
 
 				<link rel="icon" href="/meta/favicon.ico" sizes="32x32" />

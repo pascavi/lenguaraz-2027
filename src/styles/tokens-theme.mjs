@@ -69,13 +69,34 @@ const lg = {
 	},
 	surface: {
 		vibrant: {
-			background: { value: "{color.primary.light}" },
-			foreground: { value: "{color.primary.base}" }
+			background: { value: "{color.red.light}" },
+			foreground: { value: "{color.red.dark}" }
+		},
+		warm: {
+			background: { value: "{color.orange.light}" },
+			foreground: { value: "{color.black.base}" }
+		},
+		cold: {
+			background: { value: "{color.green.light}" },
+			foreground: { value: "{color.black.base}" }
+		},
+		neutral: {
+			background: { value: "{color.white.base}" },
+			foreground: { value: "{color.black.base}" }
 		}
 	},
-	cta: {
+	stress: {
 		primary: {
-			value: "{color.primary.base}"
+			value: "{color.red.base}"
+		},
+		secondary: {
+			value: "{color.green.base}"
+		},
+		tertiary: {
+			value: "{color.orange.dark}"
+		},
+		white: {
+			value: "{color.white.base}"
 		}
 	}
 };
