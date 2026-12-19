@@ -1,6 +1,6 @@
 :root {
   --lg-body-font-family: Poppins, sans-serif;
-  --lg-title-font-family: Faunces, sans-serif;
+  --lg-title-font-family: Fraunces, sans-serif;
   --lg-text-xlarge-size: clamp(1.8rem, 1.562vw, 2.4rem);
   --lg-text-xlarge-line-height: 150%;
   --lg-text-large-size: 1.8rem;
@@ -32,7 +32,16 @@
   --lg-heading-xsmall-size: 1.6rem;
   --lg-heading-xsmall-line-height: 120%;
   --lg-heading-xsmall-weight: 700;
-  --lg-surface-vibrant-background: #f6a2b0;
-  --lg-surface-vibrant-foreground: #f0707d;
-  --lg-cta-primary: #f0707d;
+  --lg-surface-vibrant-background: #EDABB0;
+  --lg-surface-vibrant-foreground: #72393E;
+  --lg-surface-warm-background: #fcedd6;
+  --lg-surface-warm-foreground: #000;
+  --lg-surface-cold-background: #dae8e2;
+  --lg-surface-cold-foreground: #000;
+  --lg-surface-neutral-background: #FFF;
+  --lg-surface-neutral-foreground: #000;
+  --lg-stress-primary: #E4727E;
+  --lg-stress-secondary: #739F8C;
+  --lg-stress-tertiary: #e0d4c3;
+  --lg-stress-white: #FFF;
 }

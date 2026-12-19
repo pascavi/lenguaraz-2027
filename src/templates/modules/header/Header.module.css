@@ -3,7 +3,7 @@
 	display: flex;
 	align-items: flex-start;
 	justify-content: center;
-	background-color: #fcedd6;
+	background-color: var(--lg-surface-warm-background);
 }
 
 .container {
@@ -20,8 +20,8 @@
 	padding: 0 2.4rem;
 }
 
-.another {
-	border-bottom: 3px solid #e0d4c3;
+.top-container {
+	border-bottom: 3px solid var(--lg-stress-tertiary);
 }
 
 .top {
@@ -91,7 +91,7 @@
 			width: 3px;
 			height: 100%;
 			transform: translateY(-50%);
-			background-color: #e0d4c3;
+			background-color: var(--lg-stress-tertiary);
 		}
 	}
 

@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/2x7vfzhq7yow-.css","style"]
-:HL["/_next/static/chunks/3ol7-y5ef9i0k.css","style"]
+:HL["/_next/static/chunks/11o-1wrobnw_4.css","style"]
+:HL["/_next/static/chunks/3y08l-mqxw8tb.css","style"]
 :HL["/svg/birds.svg","image"]
 :HL["/fonts/poppins.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/poppins-semibold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
-:HL["/fonts/faunces.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/fraunces.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"x2tV9ZqzVNf7XPjMhU1GI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HDKAQqQxpMKmHRb0Y15eB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

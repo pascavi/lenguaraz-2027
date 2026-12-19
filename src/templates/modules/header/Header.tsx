@@ -6,7 +6,7 @@ export const Header = () => {
 		<header className={styles.header}>
 			<div className={styles.container}>
 				<Flex direction="column" align="center" className={styles.inner} gap={{ sm: 40, lg: 0 }}>
-					<Flex justify="center" className={styles.another}>
+					<Flex justify="center" className={styles["top-container"]}>
 						<Flex justify="between" align="center" className={styles.top}>
 							<Flex align="center" gap={{ sm: 48, lg: 80 }} flexGrow="1">
 								<div className={styles.logo}>
@@ -18,7 +18,7 @@ export const Header = () => {
 											<a href="#">El festival</a>
 										</li>
 										<li>
-											<a href="#">El programa</a>
+											<a href="#program">El programa</a>
 										</li>
 										<li>
 											<a href="#">Los libros</a>

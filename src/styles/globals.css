@@ -17,10 +17,8 @@
 }
 
 @font-face {
-	font-family: "Faunces";
-	src: url("/fonts/faunces.woff2") format("woff2");
-	font-weight: 400;
-	font-style: normal;
+	font-family: "Fraunces";
+	src: url("/fonts/fraunces.woff2") format("woff2");
 	font-display: swap;
 }
 

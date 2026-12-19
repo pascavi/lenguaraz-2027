@@ -1,33 +1,29 @@
 const color = {
-	bg: {
-		white: { value: "#FFF" },
-		light: { value: "#F0F0F0" },
-		dark: { value: "#CCC" }
+	red: {
+		base: { value: "#E4727E" },
+		light: { value: "#EDABB0" },
+		dark: { value: "#72393E" }
 	},
-	secondary: {
-		base: { value: "#fce3bd" },
-		light: { value: "#fce8c9" }
+	green: {
+		base: { value: "#739F8C" },
+		light: { value: "#dae8e2" },
+		dark: { value: "#284438" }
 	},
-	primary: {
-		base: { value: "#f0707d" },
-		light: { value: "#f6a2b0" },
-		lighter: { value: "#fac7cc" },
-		dark: { value: "#bf404a" },
-		darker: { value: "#7a2e33" }
+	orange: {
+		base: { value: "#F9E2BE" },
+		light: { value: "#fcedd6" },
+		dark: { value: "#e0d4c3" }
 	},
-	tertiary: {
-		base: { value: "#458a70" },
-		light: { value: "#6ba18c" }
-	},
-	text: {
+	black: {
 		base: { value: "#000" },
 		light: { value: "#333" }
-	}
+	},
+	white: { base: { value: "#FFF" } }
 };
 const font = {
 	family: {
 		primary: { value: "Poppins, sans-serif" },
-		secondary: { value: "Faunces, sans-serif" }
+		secondary: { value: "Fraunces, sans-serif" }
 	},
 	weight: { regular: { value: 400 }, bold: { value: 700 } },
 	size: {
