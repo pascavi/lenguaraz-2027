@@ -33,7 +33,7 @@
   --lg-heading-xsmall-line-height: 120%;
   --lg-heading-xsmall-weight: 700;
   --lg-surface-vibrant-background: #EDABB0;
-  --lg-surface-vibrant-foreground: #72393E;
+  --lg-surface-vibrant-foreground: #AA555C;
   --lg-surface-warm-background: #fcedd6;
   --lg-surface-warm-foreground: #000;
   --lg-surface-cold-background: #dae8e2;
@@ -44,4 +44,5 @@
   --lg-stress-secondary: #739F8C;
   --lg-stress-tertiary: #e0d4c3;
   --lg-stress-white: #FFF;
+  --lg-stress-links: #AA555C;
 }

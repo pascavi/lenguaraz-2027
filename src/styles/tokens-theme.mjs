@@ -97,6 +97,9 @@ const lg = {
 		},
 		white: {
 			value: "{color.white.base}"
+		},
+		links: {
+			value: "{color.red.dark}"
 		}
 	}
 };

@@ -14,7 +14,7 @@
 }
 
 .xxxl {
-	font-family: var(--lg-title-font-family);
+	font-family: var(--lg-body-font-family);
 	font-size: var(--lg-heading-hero-title-size);
 	line-height: var(--lg-heading-hero-title-line-height);
 	font-weight: var(--lg-heading-hero-title-weight);

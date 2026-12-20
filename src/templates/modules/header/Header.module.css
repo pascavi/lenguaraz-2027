@@ -34,6 +34,15 @@
 	position: relative;
 }
 
+.small .inner {
+	min-height: 0;
+}
+
+.small .bottom {
+	width: 100%;
+	padding: 4rem 0 5.6rem;
+}
+
 .birds {
 	img {
 		width: 20rem;
@@ -60,6 +69,9 @@
 }
 
 @media (min-width: 768px) {
+	.container {
+		min-height: 34rem;
+	}
 	.birds {
 		img {
 			width: 24rem;

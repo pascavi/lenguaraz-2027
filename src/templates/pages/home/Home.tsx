@@ -4,7 +4,7 @@ import styles from "./Home.module.css";
 export const Home = () => {
 	return (
 		<main className={styles.main}>
-			<Header />
+			<Header variant="home" />
 			<Highlights />
 			<Authors />
 			<Program />

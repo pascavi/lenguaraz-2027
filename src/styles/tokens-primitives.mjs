@@ -2,7 +2,7 @@ const color = {
 	red: {
 		base: { value: "#E4727E" },
 		light: { value: "#EDABB0" },
-		dark: { value: "#72393E" }
+		dark: { value: "#AA555C" }
 	},
 	green: {
 		base: { value: "#739F8C" },
