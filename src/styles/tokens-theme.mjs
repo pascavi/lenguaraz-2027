@@ -47,7 +47,7 @@ const lg = {
 			weight: { value: "{font.weight.bold}" }
 		},
 		large: {
-			size: { value: { min: "{font.size.24}", max: "{font.size.32}" } },
+			size: { value: { min: "{font.size.24}", max: "{font.size.28}" } },
 			line_height: { value: "{font.line_height.medium}" },
 			weight: { value: "{font.weight.bold}" }
 		},

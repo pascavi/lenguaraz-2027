@@ -20,7 +20,7 @@
   --lg-heading-xlarge-size: clamp(2.8rem, 2.344vw, 3.6rem);
   --lg-heading-xlarge-line-height: 120%;
   --lg-heading-xlarge-weight: 700;
-  --lg-heading-large-size: clamp(2.4rem, 2.083vw, 3.2rem);
+  --lg-heading-large-size: clamp(2.4rem, 1.823vw, 2.8rem);
   --lg-heading-large-line-height: 120%;
   --lg-heading-large-weight: 700;
   --lg-heading-medium-size: clamp(2rem, 1.562vw, 2.4rem);

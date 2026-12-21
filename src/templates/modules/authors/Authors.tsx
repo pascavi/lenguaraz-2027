@@ -16,7 +16,7 @@ const authors = [
 export const Authors = () => {
 	return (
 		<section className={styles.authors} aria-label="Autores invitados">
-			<Flex className={styles.inner} gap={{ sm: 32, lg: 56 }} direction={{ sm: "column", md: "row" }} align="start">
+			<Flex gap={{ sm: 32, lg: 56 }} direction={{ sm: "column", md: "row" }} align="start">
 				<Flex cols={{ sm: 12, md: 2 }} direction="column" gap={{ sm: 20, md: 32 }} justify="start">
 					<Heading as="h3" size="xlarge" font="secondary" className={styles["heading"]}>
 						Voces invitadas

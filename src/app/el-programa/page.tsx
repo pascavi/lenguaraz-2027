@@ -1,13 +1,12 @@
-import { Footer, Header, Program } from "@/templates";
-
+import { DetailsPage, Program } from "@/templates";
 const Page = () => {
 	return (
 		<>
 			<title>Programa | Festival de literatura Lenguaraz</title>
 			<meta name="description" content="Programa de actividades y encuentros del Festival de literatura Lenguaraz." />
-			<Header title="El programa" label="Segunda edición - Febrero 2027" />
-			<Program />
-			<Footer />
+			<DetailsPage pathname="/el-programa" title="El programa" label="Segunda edición - El francés">
+				<Program />
+			</DetailsPage>
 		</>
 	);
 };

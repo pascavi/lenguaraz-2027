@@ -2,10 +2,7 @@ import { Highlights } from "./Highlights";
 
 export default {
 	title: "Templates/Highlights",
-	component: Highlights,
-	parameters: {
-		layout: "fullscreen"
-	}
+	component: Highlights
 };
 
 export const Component = {

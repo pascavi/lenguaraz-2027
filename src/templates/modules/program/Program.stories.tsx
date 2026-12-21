@@ -2,10 +2,7 @@ import { Program } from "./Program";
 
 export default {
 	title: "Templates/Program",
-	component: Program,
-	parameters: {
-		layout: "fullscreen"
-	}
+	component: Program
 };
 
 export const Component = {

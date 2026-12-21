@@ -1,0 +1,29 @@
+.breadcrumb ol.breadcrumbList {
+	margin: 0;
+	padding-left: 0;
+	list-style: none;
+	font-size: var(--lg-text-small-size);
+}
+
+.breadcrumb ol.breadcrumbList li {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	margin-top: 0;
+}
+
+.breadcrumb li + li::before {
+	content: "/";
+	color: var(--lg-stress-tertiary);
+}
+
+.breadcrumb a {
+	font-weight: 700;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.3rem;
+	color: var(--lg-stress-links);
+	&:active,
+	&:hover {
+		color: var(--lg-stress-primary);
+	}
+}

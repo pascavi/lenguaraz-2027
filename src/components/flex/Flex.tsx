@@ -10,7 +10,7 @@ type Gap = GapString | GapNumber;
 type Columns = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12" | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;
 
 interface Props extends React.HTMLAttributes<HTMLDivElement> {
-	as?: "div" | "section" | "article" | "aside" | "main" | "header" | "footer" | "nav" | "ul" | "li";
+	as?: "div" | "section" | "article" | "aside" | "main" | "header" | "footer" | "nav" | "ul" | "li" | "ol";
 	ref?: React.Ref<HTMLElement>;
 	direction?: Direction | Direction[] | Record<string, Direction>;
 	align?: Align | Align[] | Record<string, Align>;

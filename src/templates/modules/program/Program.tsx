@@ -60,7 +60,7 @@ const program = [
 export const Program = () => {
 	return (
 		<section id="program" className={styles.program} aria-label="Program">
-			<Flex className={styles.inner} gap={{ sm: 32, md: 48 }} direction={{ sm: "column", md: "row" }} align="start">
+			<Flex gap={{ sm: 32, md: 48 }} direction={{ sm: "column", md: "row" }} align="start">
 				<Flex cols={{ sm: 12, md: 2 }} direction="column" gap={{ sm: 20, md: 32 }} justify="start">
 					<Heading as="h3" size="xlarge" font="secondary" className={styles.heading}>
 						Programa

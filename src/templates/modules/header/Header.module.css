@@ -34,13 +34,12 @@
 	position: relative;
 }
 
-.small .inner {
-	min-height: 0;
+.default .bottom {
+	min-height: 22rem;
 }
 
-.small .bottom {
-	width: 100%;
-	padding: 4rem 0 5.6rem;
+.heading {
+	padding: 3.2rem 0;
 }
 
 .birds {
@@ -68,15 +67,22 @@
 	display: none;
 }
 
-@media (min-width: 768px) {
-	.container {
-		min-height: 34rem;
+@media (max-width: 639px) {
+	.default .container {
+		background-position: bottom -6.4rem right 0;
 	}
+}
+
+@media (min-width: 640px) {
 	.birds {
+		padding: 3.2rem 0;
 		img {
 			width: 24rem;
 		}
 	}
+}
+
+@media (min-width: 768px) {
 	.utility-nav {
 		display: block;
 	}
@@ -90,8 +96,11 @@
 
 @media (min-width: 1024px) {
 	.inner {
-		min-height: 46rem;
 		padding: 0 4.8rem;
+	}
+
+	.large .inner {
+		min-height: 46rem;
 	}
 
 	.utility-nav {
@@ -110,7 +119,7 @@
 	.birds {
 		position: relative;
 		right: 10rem;
-		top: -3.2rem;
+		top: -4.8rem;
 		img {
 			width: 26rem;
 		}
@@ -120,7 +129,7 @@
 @media (min-width: 1276px) {
 	.birds {
 		right: 12rem;
-		top: -3.2rem;
+		top: -5.6rem;
 		img {
 			width: 28rem;
 		}

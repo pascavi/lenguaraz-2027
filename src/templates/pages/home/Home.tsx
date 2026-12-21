@@ -5,9 +5,11 @@ export const Home = () => {
 	return (
 		<main className={styles.main}>
 			<Header variant="home" />
-			<Highlights />
-			<Authors />
-			<Program />
+			<div className={styles.container}>
+				<Highlights />
+				<Authors />
+				<Program />
+			</div>
 			<Footer />
 		</main>
 	);

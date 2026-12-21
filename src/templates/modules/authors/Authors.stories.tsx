@@ -2,10 +2,7 @@ import { Authors } from "./Authors";
 
 export default {
 	title: "Templates/Authors",
-	component: Authors,
-	parameters: {
-		layout: "fullscreen"
-	}
+	component: Authors
 };
 
 export const Component = {

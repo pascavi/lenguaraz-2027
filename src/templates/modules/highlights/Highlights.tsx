@@ -4,7 +4,7 @@ import styles from "./Highlights.module.css";
 export const Highlights = () => {
 	return (
 		<section className={styles.highlights} aria-label="Destacados">
-			<Flex className={styles.inner} gap={{ sm: 48, xl: 80 }} direction={{ sm: "column", md: "row" }} align="start">
+			<Flex gap={{ sm: 48, xl: 80 }} direction={{ sm: "column", md: "row" }} align="start">
 				<Flex gap={{ sm: 36, xl: 48 }} cols={{ sm: 8, lg: 9 }} direction={{ sm: "column", lg: "row" }}>
 					<Flex as="article" direction="column" justify="between" gap="16">
 						<Flex direction="column" gap={{ sm: 12, md: 24, xl: 36 }}>
@@ -19,7 +19,7 @@ export const Highlights = () => {
 								</Text>
 							</Flex>
 						</Flex>
-						<CtaLink text="Leer más" href="#" />
+						<CtaLink text="Leer más" href="/el-festival" />
 					</Flex>
 					<Flex as="article" direction="column" justify="between" gap="16">
 						<Flex direction="column" gap={{ sm: 12, md: 24, l: 36 }}>
@@ -35,7 +35,7 @@ export const Highlights = () => {
 									<b>francés</b>.
 								</Text>
 							</Flex>
-							<CtaLink text="Ver programa" href="#program" />
+							<CtaLink text="Ver programa" href="/el-programa" />
 						</Flex>
 					</Flex>
 				</Flex>

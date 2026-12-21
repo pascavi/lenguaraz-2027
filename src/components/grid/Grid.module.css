@@ -3,245 +3,685 @@
 	width: 100%;
 }
 
-.gap-0 { gap: 0; }
-.gap-4 { gap: 0.4rem; }
-.gap-8 { gap: 0.8rem; }
-.gap-12 { gap: 1.2rem; }
-.gap-16 { gap: 1.6rem; }
-.gap-20 { gap: 2rem; }
-.gap-24 { gap: 2.4rem; }
-.gap-32 { gap: 3.2rem; }
-.gap-36 { gap: 3.6rem; }
-.gap-40 { gap: 4rem; }
-.gap-48 { gap: 4.8rem; }
-.gap-56 { gap: 5.6rem; }
-.gap-60 { gap: 6rem; }
-.gap-64 { gap: 6.4rem; }
-.gap-72 { gap: 7.2rem; }
-.gap-80 { gap: 8rem; }
+.gap-0 {
+	gap: 0;
+}
+.gap-4 {
+	gap: 0.4rem;
+}
+.gap-8 {
+	gap: 0.8rem;
+}
+.gap-12 {
+	gap: 1.2rem;
+}
+.gap-16 {
+	gap: 1.6rem;
+}
+.gap-20 {
+	gap: 2rem;
+}
+.gap-24 {
+	gap: 2.4rem;
+}
+.gap-32 {
+	gap: 3.2rem;
+}
+.gap-36 {
+	gap: 3.6rem;
+}
+.gap-40 {
+	gap: 4rem;
+}
+.gap-48 {
+	gap: 4.8rem;
+}
+.gap-56 {
+	gap: 5.6rem;
+}
+.gap-60 {
+	gap: 6rem;
+}
+.gap-64 {
+	gap: 6.4rem;
+}
+.gap-72 {
+	gap: 7.2rem;
+}
+.gap-80 {
+	gap: 8rem;
+}
 
-.rows-gap-0 { row-gap: 0; }
-.rows-gap-4 { row-gap: 0.4rem; }
-.rows-gap-8 { row-gap: 0.8rem; }
-.rows-gap-12 { row-gap: 1.2rem; }
-.rows-gap-16 { row-gap: 1.6rem; }
-.rows-gap-20 { row-gap: 2rem; }
-.rows-gap-24 { row-gap: 2.4rem; }
-.rows-gap-32 { row-gap: 3.2rem; }
-.rows-gap-36 { row-gap: 3.6rem; }
-.rows-gap-40 { row-gap: 4rem; }
-.rows-gap-48 { row-gap: 4.8rem; }
-.rows-gap-56 { row-gap: 5.6rem; }
-.rows-gap-60 { row-gap: 6rem; }
-.rows-gap-64 { row-gap: 6.4rem; }
-.rows-gap-72 { row-gap: 7.2rem; }
-.rows-gap-80 { row-gap: 8rem; }
+.rows-gap-0 {
+	row-gap: 0;
+}
+.rows-gap-4 {
+	row-gap: 0.4rem;
+}
+.rows-gap-8 {
+	row-gap: 0.8rem;
+}
+.rows-gap-12 {
+	row-gap: 1.2rem;
+}
+.rows-gap-16 {
+	row-gap: 1.6rem;
+}
+.rows-gap-20 {
+	row-gap: 2rem;
+}
+.rows-gap-24 {
+	row-gap: 2.4rem;
+}
+.rows-gap-32 {
+	row-gap: 3.2rem;
+}
+.rows-gap-36 {
+	row-gap: 3.6rem;
+}
+.rows-gap-40 {
+	row-gap: 4rem;
+}
+.rows-gap-48 {
+	row-gap: 4.8rem;
+}
+.rows-gap-56 {
+	row-gap: 5.6rem;
+}
+.rows-gap-60 {
+	row-gap: 6rem;
+}
+.rows-gap-64 {
+	row-gap: 6.4rem;
+}
+.rows-gap-72 {
+	row-gap: 7.2rem;
+}
+.rows-gap-80 {
+	row-gap: 8rem;
+}
 
-.cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
-.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-.cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-.cols-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
-.cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-.cols-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
-.cols-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-.cols-11 { grid-template-columns: repeat(11, minmax(0, 1fr)); }
-.cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.cols-1 {
+	grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.cols-2 {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cols-3 {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.cols-4 {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.cols-5 {
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.cols-6 {
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.cols-7 {
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.cols-8 {
+	grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+.cols-9 {
+	grid-template-columns: repeat(9, minmax(0, 1fr));
+}
+.cols-10 {
+	grid-template-columns: repeat(10, minmax(0, 1fr));
+}
+.cols-11 {
+	grid-template-columns: repeat(11, minmax(0, 1fr));
+}
+.cols-12 {
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+}
 
 @media (min-width: 640px) {
-	.gap-0-for-md { gap: 0; }
-	.gap-4-for-md { gap: 0.4rem; }
-	.gap-8-for-md { gap: 0.8rem; }
-	.gap-12-for-md { gap: 1.2rem; }
-	.gap-16-for-md { gap: 1.6rem; }
-	.gap-20-for-md { gap: 2rem; }
-	.gap-24-for-md { gap: 2.4rem; }
-	.gap-32-for-md { gap: 3.2rem; }
-	.gap-36-for-md { gap: 3.6rem; }
-	.gap-40-for-md { gap: 4rem; }
-	.gap-48-for-md { gap: 4.8rem; }
-	.gap-56-for-md { gap: 5.6rem; }
-	.gap-60-for-md { gap: 6rem; }
-	.gap-64-for-md { gap: 6.4rem; }
-	.gap-72-for-md { gap: 7.2rem; }
-	.gap-80-for-md { gap: 8rem; }
+	.gap-0-for-md {
+		gap: 0;
+	}
+	.gap-4-for-md {
+		gap: 0.4rem;
+	}
+	.gap-8-for-md {
+		gap: 0.8rem;
+	}
+	.gap-12-for-md {
+		gap: 1.2rem;
+	}
+	.gap-16-for-md {
+		gap: 1.6rem;
+	}
+	.gap-20-for-md {
+		gap: 2rem;
+	}
+	.gap-24-for-md {
+		gap: 2.4rem;
+	}
+	.gap-32-for-md {
+		gap: 3.2rem;
+	}
+	.gap-36-for-md {
+		gap: 3.6rem;
+	}
+	.gap-40-for-md {
+		gap: 4rem;
+	}
+	.gap-48-for-md {
+		gap: 4.8rem;
+	}
+	.gap-56-for-md {
+		gap: 5.6rem;
+	}
+	.gap-60-for-md {
+		gap: 6rem;
+	}
+	.gap-64-for-md {
+		gap: 6.4rem;
+	}
+	.gap-72-for-md {
+		gap: 7.2rem;
+	}
+	.gap-80-for-md {
+		gap: 8rem;
+	}
 
-	.rows-gap-0-for-md { row-gap: 0; }
-	.rows-gap-4-for-md { row-gap: 0.4rem; }
-	.rows-gap-8-for-md { row-gap: 0.8rem; }
-	.rows-gap-12-for-md { row-gap: 1.2rem; }
-	.rows-gap-16-for-md { row-gap: 1.6rem; }
-	.rows-gap-20-for-md { row-gap: 2rem; }
-	.rows-gap-24-for-md { row-gap: 2.4rem; }
-	.rows-gap-32-for-md { row-gap: 3.2rem; }
-	.rows-gap-36-for-md { row-gap: 3.6rem; }
-	.rows-gap-40-for-md { row-gap: 4rem; }
-	.rows-gap-48-for-md { row-gap: 4.8rem; }
-	.rows-gap-56-for-md { row-gap: 5.6rem; }
-	.rows-gap-60-for-md { row-gap: 6rem; }
-	.rows-gap-64-for-md { row-gap: 6.4rem; }
-	.rows-gap-72-for-md { row-gap: 7.2rem; }
-	.rows-gap-80-for-md { row-gap: 8rem; }
+	.rows-gap-0-for-md {
+		row-gap: 0;
+	}
+	.rows-gap-4-for-md {
+		row-gap: 0.4rem;
+	}
+	.rows-gap-8-for-md {
+		row-gap: 0.8rem;
+	}
+	.rows-gap-12-for-md {
+		row-gap: 1.2rem;
+	}
+	.rows-gap-16-for-md {
+		row-gap: 1.6rem;
+	}
+	.rows-gap-20-for-md {
+		row-gap: 2rem;
+	}
+	.rows-gap-24-for-md {
+		row-gap: 2.4rem;
+	}
+	.rows-gap-32-for-md {
+		row-gap: 3.2rem;
+	}
+	.rows-gap-36-for-md {
+		row-gap: 3.6rem;
+	}
+	.rows-gap-40-for-md {
+		row-gap: 4rem;
+	}
+	.rows-gap-48-for-md {
+		row-gap: 4.8rem;
+	}
+	.rows-gap-56-for-md {
+		row-gap: 5.6rem;
+	}
+	.rows-gap-60-for-md {
+		row-gap: 6rem;
+	}
+	.rows-gap-64-for-md {
+		row-gap: 6.4rem;
+	}
+	.rows-gap-72-for-md {
+		row-gap: 7.2rem;
+	}
+	.rows-gap-80-for-md {
+		row-gap: 8rem;
+	}
 
-	.cols-1-for-md { grid-template-columns: repeat(1, minmax(0, 1fr)); }
-	.cols-2-for-md { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.cols-3-for-md { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-	.cols-4-for-md { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-	.cols-5-for-md { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-	.cols-6-for-md { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-	.cols-7-for-md { grid-template-columns: repeat(7, minmax(0, 1fr)); }
-	.cols-8-for-md { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-	.cols-9-for-md { grid-template-columns: repeat(9, minmax(0, 1fr)); }
-	.cols-10-for-md { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-	.cols-11-for-md { grid-template-columns: repeat(11, minmax(0, 1fr)); }
-	.cols-12-for-md { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+	.cols-1-for-md {
+		grid-template-columns: repeat(1, minmax(0, 1fr));
+	}
+	.cols-2-for-md {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.cols-3-for-md {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.cols-4-for-md {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+	.cols-5-for-md {
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+	}
+	.cols-6-for-md {
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+	}
+	.cols-7-for-md {
+		grid-template-columns: repeat(7, minmax(0, 1fr));
+	}
+	.cols-8-for-md {
+		grid-template-columns: repeat(8, minmax(0, 1fr));
+	}
+	.cols-9-for-md {
+		grid-template-columns: repeat(9, minmax(0, 1fr));
+	}
+	.cols-10-for-md {
+		grid-template-columns: repeat(10, minmax(0, 1fr));
+	}
+	.cols-11-for-md {
+		grid-template-columns: repeat(11, minmax(0, 1fr));
+	}
+	.cols-12-for-md {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+	}
 }
 
 @media (min-width: 1024px) {
-	.gap-0-for-lg { gap: 0; }
-	.gap-4-for-lg { gap: 0.4rem; }
-	.gap-8-for-lg { gap: 0.8rem; }
-	.gap-12-for-lg { gap: 1.2rem; }
-	.gap-16-for-lg { gap: 1.6rem; }
-	.gap-20-for-lg { gap: 2rem; }
-	.gap-24-for-lg { gap: 2.4rem; }
-	.gap-32-for-lg { gap: 3.2rem; }
-	.gap-36-for-lg { gap: 3.6rem; }
-	.gap-40-for-lg { gap: 4rem; }
-	.gap-48-for-lg { gap: 4.8rem; }
-	.gap-56-for-lg { gap: 5.6rem; }
-	.gap-60-for-lg { gap: 6rem; }
-	.gap-64-for-lg { gap: 6.4rem; }
-	.gap-72-for-lg { gap: 7.2rem; }
-	.gap-80-for-lg { gap: 8rem; }
+	.gap-0-for-lg {
+		gap: 0;
+	}
+	.gap-4-for-lg {
+		gap: 0.4rem;
+	}
+	.gap-8-for-lg {
+		gap: 0.8rem;
+	}
+	.gap-12-for-lg {
+		gap: 1.2rem;
+	}
+	.gap-16-for-lg {
+		gap: 1.6rem;
+	}
+	.gap-20-for-lg {
+		gap: 2rem;
+	}
+	.gap-24-for-lg {
+		gap: 2.4rem;
+	}
+	.gap-32-for-lg {
+		gap: 3.2rem;
+	}
+	.gap-36-for-lg {
+		gap: 3.6rem;
+	}
+	.gap-40-for-lg {
+		gap: 4rem;
+	}
+	.gap-48-for-lg {
+		gap: 4.8rem;
+	}
+	.gap-56-for-lg {
+		gap: 5.6rem;
+	}
+	.gap-60-for-lg {
+		gap: 6rem;
+	}
+	.gap-64-for-lg {
+		gap: 6.4rem;
+	}
+	.gap-72-for-lg {
+		gap: 7.2rem;
+	}
+	.gap-80-for-lg {
+		gap: 8rem;
+	}
 
-	.rows-gap-0-for-lg { row-gap: 0; }
-	.rows-gap-4-for-lg { row-gap: 0.4rem; }
-	.rows-gap-8-for-lg { row-gap: 0.8rem; }
-	.rows-gap-12-for-lg { row-gap: 1.2rem; }
-	.rows-gap-16-for-lg { row-gap: 1.6rem; }
-	.rows-gap-20-for-lg { row-gap: 2rem; }
-	.rows-gap-24-for-lg { row-gap: 2.4rem; }
-	.rows-gap-32-for-lg { row-gap: 3.2rem; }
-	.rows-gap-36-for-lg { row-gap: 3.6rem; }
-	.rows-gap-40-for-lg { row-gap: 4rem; }
-	.rows-gap-48-for-lg { row-gap: 4.8rem; }
-	.rows-gap-56-for-lg { row-gap: 5.6rem; }
-	.rows-gap-60-for-lg { row-gap: 6rem; }
-	.rows-gap-64-for-lg { row-gap: 6.4rem; }
-	.rows-gap-72-for-lg { row-gap: 7.2rem; }
-	.rows-gap-80-for-lg { row-gap: 8rem; }
+	.rows-gap-0-for-lg {
+		row-gap: 0;
+	}
+	.rows-gap-4-for-lg {
+		row-gap: 0.4rem;
+	}
+	.rows-gap-8-for-lg {
+		row-gap: 0.8rem;
+	}
+	.rows-gap-12-for-lg {
+		row-gap: 1.2rem;
+	}
+	.rows-gap-16-for-lg {
+		row-gap: 1.6rem;
+	}
+	.rows-gap-20-for-lg {
+		row-gap: 2rem;
+	}
+	.rows-gap-24-for-lg {
+		row-gap: 2.4rem;
+	}
+	.rows-gap-32-for-lg {
+		row-gap: 3.2rem;
+	}
+	.rows-gap-36-for-lg {
+		row-gap: 3.6rem;
+	}
+	.rows-gap-40-for-lg {
+		row-gap: 4rem;
+	}
+	.rows-gap-48-for-lg {
+		row-gap: 4.8rem;
+	}
+	.rows-gap-56-for-lg {
+		row-gap: 5.6rem;
+	}
+	.rows-gap-60-for-lg {
+		row-gap: 6rem;
+	}
+	.rows-gap-64-for-lg {
+		row-gap: 6.4rem;
+	}
+	.rows-gap-72-for-lg {
+		row-gap: 7.2rem;
+	}
+	.rows-gap-80-for-lg {
+		row-gap: 8rem;
+	}
 
-	.cols-1-for-lg { grid-template-columns: repeat(1, minmax(0, 1fr)); }
-	.cols-2-for-lg { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.cols-3-for-lg { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-	.cols-4-for-lg { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-	.cols-5-for-lg { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-	.cols-6-for-lg { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-	.cols-7-for-lg { grid-template-columns: repeat(7, minmax(0, 1fr)); }
-	.cols-8-for-lg { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-	.cols-9-for-lg { grid-template-columns: repeat(9, minmax(0, 1fr)); }
-	.cols-10-for-lg { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-	.cols-11-for-lg { grid-template-columns: repeat(11, minmax(0, 1fr)); }
-	.cols-12-for-lg { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+	.cols-1-for-lg {
+		grid-template-columns: repeat(1, minmax(0, 1fr));
+	}
+	.cols-2-for-lg {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.cols-3-for-lg {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.cols-4-for-lg {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+	.cols-5-for-lg {
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+	}
+	.cols-6-for-lg {
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+	}
+	.cols-7-for-lg {
+		grid-template-columns: repeat(7, minmax(0, 1fr));
+	}
+	.cols-8-for-lg {
+		grid-template-columns: repeat(8, minmax(0, 1fr));
+	}
+	.cols-9-for-lg {
+		grid-template-columns: repeat(9, minmax(0, 1fr));
+	}
+	.cols-10-for-lg {
+		grid-template-columns: repeat(10, minmax(0, 1fr));
+	}
+	.cols-11-for-lg {
+		grid-template-columns: repeat(11, minmax(0, 1fr));
+	}
+	.cols-12-for-lg {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+	}
 }
 
 @media (min-width: 1276px) {
-	.gap-0-for-xl { gap: 0; }
-	.gap-4-for-xl { gap: 0.4rem; }
-	.gap-8-for-xl { gap: 0.8rem; }
-	.gap-12-for-xl { gap: 1.2rem; }
-	.gap-16-for-xl { gap: 1.6rem; }
-	.gap-20-for-xl { gap: 2rem; }
-	.gap-24-for-xl { gap: 2.4rem; }
-	.gap-32-for-xl { gap: 3.2rem; }
-	.gap-36-for-xl { gap: 3.6rem; }
-	.gap-40-for-xl { gap: 4rem; }
-	.gap-48-for-xl { gap: 4.8rem; }
-	.gap-56-for-xl { gap: 5.6rem; }
-	.gap-60-for-xl { gap: 6rem; }
-	.gap-64-for-xl { gap: 6.4rem; }
-	.gap-72-for-xl { gap: 7.2rem; }
-	.gap-80-for-xl { gap: 8rem; }
+	.gap-0-for-xl {
+		gap: 0;
+	}
+	.gap-4-for-xl {
+		gap: 0.4rem;
+	}
+	.gap-8-for-xl {
+		gap: 0.8rem;
+	}
+	.gap-12-for-xl {
+		gap: 1.2rem;
+	}
+	.gap-16-for-xl {
+		gap: 1.6rem;
+	}
+	.gap-20-for-xl {
+		gap: 2rem;
+	}
+	.gap-24-for-xl {
+		gap: 2.4rem;
+	}
+	.gap-32-for-xl {
+		gap: 3.2rem;
+	}
+	.gap-36-for-xl {
+		gap: 3.6rem;
+	}
+	.gap-40-for-xl {
+		gap: 4rem;
+	}
+	.gap-48-for-xl {
+		gap: 4.8rem;
+	}
+	.gap-56-for-xl {
+		gap: 5.6rem;
+	}
+	.gap-60-for-xl {
+		gap: 6rem;
+	}
+	.gap-64-for-xl {
+		gap: 6.4rem;
+	}
+	.gap-72-for-xl {
+		gap: 7.2rem;
+	}
+	.gap-80-for-xl {
+		gap: 8rem;
+	}
 
-	.rows-gap-0-for-xl { row-gap: 0; }
-	.rows-gap-4-for-xl { row-gap: 0.4rem; }
-	.rows-gap-8-for-xl { row-gap: 0.8rem; }
-	.rows-gap-12-for-xl { row-gap: 1.2rem; }
-	.rows-gap-16-for-xl { row-gap: 1.6rem; }
-	.rows-gap-20-for-xl { row-gap: 2rem; }
-	.rows-gap-24-for-xl { row-gap: 2.4rem; }
-	.rows-gap-32-for-xl { row-gap: 3.2rem; }
-	.rows-gap-36-for-xl { row-gap: 3.6rem; }
-	.rows-gap-40-for-xl { row-gap: 4rem; }
-	.rows-gap-48-for-xl { row-gap: 4.8rem; }
-	.rows-gap-56-for-xl { row-gap: 5.6rem; }
-	.rows-gap-60-for-xl { row-gap: 6rem; }
-	.rows-gap-64-for-xl { row-gap: 6.4rem; }
-	.rows-gap-72-for-xl { row-gap: 7.2rem; }
-	.rows-gap-80-for-xl { row-gap: 8rem; }
+	.rows-gap-0-for-xl {
+		row-gap: 0;
+	}
+	.rows-gap-4-for-xl {
+		row-gap: 0.4rem;
+	}
+	.rows-gap-8-for-xl {
+		row-gap: 0.8rem;
+	}
+	.rows-gap-12-for-xl {
+		row-gap: 1.2rem;
+	}
+	.rows-gap-16-for-xl {
+		row-gap: 1.6rem;
+	}
+	.rows-gap-20-for-xl {
+		row-gap: 2rem;
+	}
+	.rows-gap-24-for-xl {
+		row-gap: 2.4rem;
+	}
+	.rows-gap-32-for-xl {
+		row-gap: 3.2rem;
+	}
+	.rows-gap-36-for-xl {
+		row-gap: 3.6rem;
+	}
+	.rows-gap-40-for-xl {
+		row-gap: 4rem;
+	}
+	.rows-gap-48-for-xl {
+		row-gap: 4.8rem;
+	}
+	.rows-gap-56-for-xl {
+		row-gap: 5.6rem;
+	}
+	.rows-gap-60-for-xl {
+		row-gap: 6rem;
+	}
+	.rows-gap-64-for-xl {
+		row-gap: 6.4rem;
+	}
+	.rows-gap-72-for-xl {
+		row-gap: 7.2rem;
+	}
+	.rows-gap-80-for-xl {
+		row-gap: 8rem;
+	}
 
-	.cols-1-for-xl { grid-template-columns: repeat(1, minmax(0, 1fr)); }
-	.cols-2-for-xl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.cols-3-for-xl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-	.cols-4-for-xl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-	.cols-5-for-xl { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-	.cols-6-for-xl { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-	.cols-7-for-xl { grid-template-columns: repeat(7, minmax(0, 1fr)); }
-	.cols-8-for-xl { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-	.cols-9-for-xl { grid-template-columns: repeat(9, minmax(0, 1fr)); }
-	.cols-10-for-xl { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-	.cols-11-for-xl { grid-template-columns: repeat(11, minmax(0, 1fr)); }
-	.cols-12-for-xl { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+	.cols-1-for-xl {
+		grid-template-columns: repeat(1, minmax(0, 1fr));
+	}
+	.cols-2-for-xl {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.cols-3-for-xl {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.cols-4-for-xl {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+	.cols-5-for-xl {
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+	}
+	.cols-6-for-xl {
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+	}
+	.cols-7-for-xl {
+		grid-template-columns: repeat(7, minmax(0, 1fr));
+	}
+	.cols-8-for-xl {
+		grid-template-columns: repeat(8, minmax(0, 1fr));
+	}
+	.cols-9-for-xl {
+		grid-template-columns: repeat(9, minmax(0, 1fr));
+	}
+	.cols-10-for-xl {
+		grid-template-columns: repeat(10, minmax(0, 1fr));
+	}
+	.cols-11-for-xl {
+		grid-template-columns: repeat(11, minmax(0, 1fr));
+	}
+	.cols-12-for-xl {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+	}
 }
 
 @media (min-width: 1536px) {
-	.gap-0-for-xxl { gap: 0; }
-	.gap-4-for-xxl { gap: 0.4rem; }
-	.gap-8-for-xxl { gap: 0.8rem; }
-	.gap-12-for-xxl { gap: 1.2rem; }
-	.gap-16-for-xxl { gap: 1.6rem; }
-	.gap-20-for-xxl { gap: 2rem; }
-	.gap-24-for-xxl { gap: 2.4rem; }
-	.gap-32-for-xxl { gap: 3.2rem; }
-	.gap-36-for-xxl { gap: 3.6rem; }
-	.gap-40-for-xxl { gap: 4rem; }
-	.gap-48-for-xxl { gap: 4.8rem; }
-	.gap-56-for-xxl { gap: 5.6rem; }
-	.gap-60-for-xxl { gap: 6rem; }
-	.gap-64-for-xxl { gap: 6.4rem; }
-	.gap-72-for-xxl { gap: 7.2rem; }
-	.gap-80-for-xxl { gap: 8rem; }
+	.gap-0-for-xxl {
+		gap: 0;
+	}
+	.gap-4-for-xxl {
+		gap: 0.4rem;
+	}
+	.gap-8-for-xxl {
+		gap: 0.8rem;
+	}
+	.gap-12-for-xxl {
+		gap: 1.2rem;
+	}
+	.gap-16-for-xxl {
+		gap: 1.6rem;
+	}
+	.gap-20-for-xxl {
+		gap: 2rem;
+	}
+	.gap-24-for-xxl {
+		gap: 2.4rem;
+	}
+	.gap-32-for-xxl {
+		gap: 3.2rem;
+	}
+	.gap-36-for-xxl {
+		gap: 3.6rem;
+	}
+	.gap-40-for-xxl {
+		gap: 4rem;
+	}
+	.gap-48-for-xxl {
+		gap: 4.8rem;
+	}
+	.gap-56-for-xxl {
+		gap: 5.6rem;
+	}
+	.gap-60-for-xxl {
+		gap: 6rem;
+	}
+	.gap-64-for-xxl {
+		gap: 6.4rem;
+	}
+	.gap-72-for-xxl {
+		gap: 7.2rem;
+	}
+	.gap-80-for-xxl {
+		gap: 8rem;
+	}
 
-	.rows-gap-0-for-xxl { row-gap: 0; }
-	.rows-gap-4-for-xxl { row-gap: 0.4rem; }
-	.rows-gap-8-for-xxl { row-gap: 0.8rem; }
-	.rows-gap-12-for-xxl { row-gap: 1.2rem; }
-	.rows-gap-16-for-xxl { row-gap: 1.6rem; }
-	.rows-gap-20-for-xxl { row-gap: 2rem; }
-	.rows-gap-24-for-xxl { row-gap: 2.4rem; }
-	.rows-gap-32-for-xxl { row-gap: 3.2rem; }
-	.rows-gap-36-for-xxl { row-gap: 3.6rem; }
-	.rows-gap-40-for-xxl { row-gap: 4rem; }
-	.rows-gap-48-for-xxl { row-gap: 4.8rem; }
-	.rows-gap-56-for-xxl { row-gap: 5.6rem; }
-	.rows-gap-60-for-xxl { row-gap: 6rem; }
-	.rows-gap-64-for-xxl { row-gap: 6.4rem; }
-	.rows-gap-72-for-xxl { row-gap: 7.2rem; }
-	.rows-gap-80-for-xxl { row-gap: 8rem; }
+	.rows-gap-0-for-xxl {
+		row-gap: 0;
+	}
+	.rows-gap-4-for-xxl {
+		row-gap: 0.4rem;
+	}
+	.rows-gap-8-for-xxl {
+		row-gap: 0.8rem;
+	}
+	.rows-gap-12-for-xxl {
+		row-gap: 1.2rem;
+	}
+	.rows-gap-16-for-xxl {
+		row-gap: 1.6rem;
+	}
+	.rows-gap-20-for-xxl {
+		row-gap: 2rem;
+	}
+	.rows-gap-24-for-xxl {
+		row-gap: 2.4rem;
+	}
+	.rows-gap-32-for-xxl {
+		row-gap: 3.2rem;
+	}
+	.rows-gap-36-for-xxl {
+		row-gap: 3.6rem;
+	}
+	.rows-gap-40-for-xxl {
+		row-gap: 4rem;
+	}
+	.rows-gap-48-for-xxl {
+		row-gap: 4.8rem;
+	}
+	.rows-gap-56-for-xxl {
+		row-gap: 5.6rem;
+	}
+	.rows-gap-60-for-xxl {
+		row-gap: 6rem;
+	}
+	.rows-gap-64-for-xxl {
+		row-gap: 6.4rem;
+	}
+	.rows-gap-72-for-xxl {
+		row-gap: 7.2rem;
+	}
+	.rows-gap-80-for-xxl {
+		row-gap: 8rem;
+	}
 
-	.cols-1-for-xxl { grid-template-columns: repeat(1, minmax(0, 1fr)); }
-	.cols-2-for-xxl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.cols-3-for-xxl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-	.cols-4-for-xxl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-	.cols-5-for-xxl { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-	.cols-6-for-xxl { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-	.cols-7-for-xxl { grid-template-columns: repeat(7, minmax(0, 1fr)); }
-	.cols-8-for-xxl { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-	.cols-9-for-xxl { grid-template-columns: repeat(9, minmax(0, 1fr)); }
-	.cols-10-for-xxl { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-	.cols-11-for-xxl { grid-template-columns: repeat(11, minmax(0, 1fr)); }
-	.cols-12-for-xxl { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+	.cols-1-for-xxl {
+		grid-template-columns: repeat(1, minmax(0, 1fr));
+	}
+	.cols-2-for-xxl {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.cols-3-for-xxl {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.cols-4-for-xxl {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+	.cols-5-for-xxl {
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+	}
+	.cols-6-for-xxl {
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+	}
+	.cols-7-for-xxl {
+		grid-template-columns: repeat(7, minmax(0, 1fr));
+	}
+	.cols-8-for-xxl {
+		grid-template-columns: repeat(8, minmax(0, 1fr));
+	}
+	.cols-9-for-xxl {
+		grid-template-columns: repeat(9, minmax(0, 1fr));
+	}
+	.cols-10-for-xxl {
+		grid-template-columns: repeat(10, minmax(0, 1fr));
+	}
+	.cols-11-for-xxl {
+		grid-template-columns: repeat(11, minmax(0, 1fr));
+	}
+	.cols-12-for-xxl {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+	}
 }

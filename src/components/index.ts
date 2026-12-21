@@ -6,3 +6,5 @@ export * from "./icon/IconAsButton";
 export * from "./flex/Flex";
 export * from "./grid/Grid";
 export * from "./cta-link/CtaLink";
+export * from "./breadcrumb/Breadcrumb";
+export * from "./rich-text/RichText";

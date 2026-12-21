@@ -5,9 +5,9 @@ import { usePathname } from "next/navigation";
 
 const Context = React.createContext({});
 type Props = {
-  children: React.ReactNode;
-  env: Record<string, string>;
-  lang?: "en" | "ga";
+	children: React.ReactNode;
+	env: Record<string, string>;
+	lang?: "en" | "ga";
 };
 
 /**
@@ -15,16 +15,15 @@ type Props = {
  * @param {Props} props - The props for the GlobalContext
  */
 export function GlobalContext({ children, env }: Props) {
-  const pathname = usePathname();
-  const [title, setTitle] = React.useState(null);
+	const pathname = usePathname();
+	const [title, setTitle] = React.useState(null);
 
-  React.useEffect(() => {
-    if (document.title !== title) setTitle(document.title);
-  }, [pathname]);
+	React.useEffect(() => {
+		if (document.title !== title) setTitle(document.title);
+	}, [pathname]);
 
-  const contextValue = React.useMemo(() => ({ env, title }), [title, env]);
-  return <Context value={contextValue}>{children}</Context>;
+	const contextValue = React.useMemo(() => ({ env, title }), [title, env]);
+	return <Context value={contextValue}>{children}</Context>;
 }
 
-export const useGlobalContext = () =>
-  React.use(Context) || ({} as ReturnType<typeof useGlobalContext>);
+export const useGlobalContext = () => React.use(Context) || ({} as ReturnType<typeof useGlobalContext>);
