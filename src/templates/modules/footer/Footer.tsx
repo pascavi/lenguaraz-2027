@@ -4,7 +4,7 @@ import styles from "./Footer.module.css";
 const footerLinks = [
 	{ label: "Contacto", href: "/el-proyecto" },
 	{ label: "Agradecimientos", href: "/el-proyecto#agradecimientos" },
-	{ label: "Aviso legal", href: "/la-web" },
+	{ label: "Sobre esta web", href: "/la-web" },
 	{ label: "Facebook", href: "https://www.facebook.com/lenguarazfest", external: true },
 	{ label: "Instagram", href: "https://www.instagram.com/festivallenguaraz", external: true },
 	{ label: "Bluesky", href: "https://bsky.app/profile/lenguarazfest.bsky.social", external: true }
@@ -19,7 +19,7 @@ export const Footer = () => {
 						<p id="footer-more-info" className={styles.label}>
 							Más información:
 						</p>
-						<Grid as="ul" className={styles.links} cols={{ sm: 2, md: 1, lg: 2 }} gap="8">
+						<Grid as="ul" className={styles.links} cols={{ sm: 2, md: 1, lg: 2 }} gap="32" rowsGap="8">
 							{footerLinks.map(link => (
 								<li key={link.label}>
 									<a
@@ -34,7 +34,7 @@ export const Footer = () => {
 						</Grid>
 					</nav>
 
-					<Flex direction="column" gap="24" className={styles.support}>
+					<Flex direction="column" gap="24" className={styles.support} cols="6">
 						<Flex align="center" flexWrap className={styles.logos}>
 							<img
 								src="/images/logos/mubam.png"

@@ -9,18 +9,22 @@
 	font-weight: 600;
 	line-height: 180%;
 	text-decoration: none;
-	border-bottom: 2px solid var(--lg-stress-primary);
+	border-bottom: 2px solid var(--lg-links-link);
 	white-space: nowrap;
 
-	&:hover .arrow {
-		right: -0.3rem;
+	&:hover {
+		border-bottom-color: var(--lg-links-active);
+		.arrow {
+			right: -0.3rem;
+			color: var(--lg-links-active);
+		}
 	}
-}
 
-.arrow {
-	flex: 0 0 auto;
-	color: var(--lg-stress-primary);
-	position: relative;
-	right: 0;
-	transition: all 0.3s ease;
+	.arrow {
+		flex: 0 0 auto;
+		color: var(--lg-links-link);
+		position: relative;
+		right: 0;
+		transition: all 0.3s ease;
+	}
 }

@@ -31,6 +31,7 @@ const font = {
 		12: { value: 1.2, type: "fontSize" },
 		14: { value: 1.4, type: "fontSize" },
 		16: { value: 1.6, type: "fontSize" },
+		17: { value: 1.7, type: "fontSize" },
 		18: { value: 1.8, type: "fontSize" },
 		20: { value: 2.0, type: "fontSize" },
 		24: { value: 2.4, type: "fontSize" },

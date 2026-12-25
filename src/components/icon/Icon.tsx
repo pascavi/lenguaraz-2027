@@ -3,7 +3,7 @@ import styles from "./Icon.module.css";
 
 type Props = {
 	codename: IconCodename;
-	size?: "48" | "36" | "32" | "24" | "16";
+	size?: "48" | "36" | "32" | "24" | "20" | "16";
 	ariaLabel?: string;
 	className?: string;
 } & React.SVGProps<SVGSVGElement>;
@@ -15,7 +15,7 @@ type Props = {
 export function Icon(props: Props) {
 	const { codename, size, ariaLabel, className, ...rest } = props;
 	const { classNames } = useMemo(() => {
-		const sizeClass = ["48", "36", "32", "24", "16"].includes(size) ? `size-${size}` : "size-24";
+		const sizeClass = ["48", "36", "32", "24", "20", "16"].includes(size) ? `size-${size}` : "size-24";
 		const classNames = [styles["icon"], styles[sizeClass], className].filter(Boolean).join(" ");
 		return { classNames };
 	}, [size, className]);

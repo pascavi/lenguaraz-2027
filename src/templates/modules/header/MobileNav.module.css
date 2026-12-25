@@ -1,0 +1,56 @@
+.overlay {
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: 0;
+	z-index: 10;
+	padding: 2rem 1.6rem;
+	background-color: var(--lg-surface-neutral-background);
+	color: var(--lg-surface-neutral-foreground);
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+	visibility: hidden;
+	transform: translateY(-100%);
+
+	a {
+		color: inherit;
+		text-decoration: none;
+	}
+
+	ul {
+		list-style: none;
+		font-size: 1.3rem;
+		font-weight: 600;
+	}
+}
+
+.open {
+	visibility: visible;
+	transform: none;
+}
+
+.overlay .social {
+	width: auto;
+	color: var(--lg-surface-vibrant-foreground);
+
+	a {
+		line-height: 0;
+	}
+
+	button {
+		color: inherit;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.overlay {
+		transition:
+			transform 0.3s ease-in-out,
+			visibility 0.3s;
+	}
+}
+
+@media (min-width: 768px) {
+	.overlay {
+		display: none;
+	}
+}

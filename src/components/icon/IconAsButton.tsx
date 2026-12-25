@@ -4,7 +4,7 @@ import styles from "./Icon.module.css";
 
 type Props = React.ButtonHTMLAttributes<HTMLButtonElement> & {
 	codename: IconCodename;
-	size?: "48" | "36" | "32" | "24" | "16";
+	size?: "48" | "36" | "32" | "24" | "20" | "16";
 	className?: string;
 };
 

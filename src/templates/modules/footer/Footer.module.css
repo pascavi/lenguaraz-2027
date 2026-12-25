@@ -48,9 +48,6 @@
 }
 
 .support {
-	display: flex;
-	flex-direction: column;
-	gap: 2.4rem;
 	line-height: 4rem;
 	max-width: 60rem;
 }
@@ -101,10 +98,6 @@
 
 	.info-nav {
 		min-width: 22rem;
-	}
-
-	.support {
-		margin-left: auto;
 	}
 }
 

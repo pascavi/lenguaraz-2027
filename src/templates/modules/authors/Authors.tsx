@@ -5,7 +5,7 @@ const authors = [
 	{ name: "Azahara Palomeque", title: "Escritora y poeta", image: "/images/azahara-palomeque.jpg" },
 	{ name: "Carmen Pujante", title: "Profesora de teoría de la literatura", image: "/images/carmen-pujante.jpg" },
 	{ name: "Juan Arnau", title: "Filósofo y ensayista", image: "/images/juan-arnau.jpg" },
-	{ name: "Maram El Musri", title: "Poeta y escritora", image: "/images/maram-el-musri.jpg" },
+	{ name: "Maram al-Masri", title: "Poeta y escritora", image: "/images/maram-el-musri.jpg" },
 	{ name: "Mariola Urrea", title: "Catedrática de Derecho", image: "/images/mariola-urrea.jpg" },
 	{ name: "Marta Carnicero", title: "Escritora y divulgadora", image: "/images/marta-carnicero.jpg" },
 	{ name: "Miguel Ángel Hernández", title: "Escritor e historiador del arte", image: "/images/miguel-angel-hernandez.jpg" },

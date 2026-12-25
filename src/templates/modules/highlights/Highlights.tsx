@@ -5,7 +5,7 @@ export const Highlights = () => {
 	return (
 		<section className={styles.highlights} aria-label="Destacados">
 			<Flex gap={{ sm: 48, xl: 80 }} direction={{ sm: "column", md: "row" }} align="start">
-				<Flex gap={{ sm: 36, xl: 48 }} cols={{ sm: 8, lg: 9 }} direction={{ sm: "column", lg: "row" }}>
+				<Flex gap={{ sm: 56, xl: 48 }} cols={{ sm: 8, lg: 9 }} direction={{ sm: "column", lg: "row" }}>
 					<Flex as="article" direction="column" justify="between" gap="16">
 						<Flex direction="column" gap={{ sm: 12, md: 24, xl: 36 }}>
 							<Heading as="h3" size="large">

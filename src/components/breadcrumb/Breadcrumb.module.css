@@ -21,9 +21,9 @@
 	font-weight: 700;
 	text-decoration-thickness: 2px;
 	text-underline-offset: 0.3rem;
-	color: var(--lg-stress-links);
+	color: var(--lg-links-link);
 	&:active,
 	&:hover {
-		color: var(--lg-stress-primary);
+		color: var(--lg-links-active);
 	}
 }

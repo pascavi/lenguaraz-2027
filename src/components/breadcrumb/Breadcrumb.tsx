@@ -16,7 +16,7 @@ export const Breadcrumb = ({ pathname, items, className }: Props) => {
 	const resolvedItems = pathname ? BREADCRUMBS[pathname] || [] : items || [];
 
 	return (
-		<nav className={[styles.breadcrumb, className].filter(Boolean).join(" ")} aria-label="Estás aquí">
+		<nav className={[styles.breadcrumb, className].filter(Boolean).join(" ")} aria-label="Ubicación actual">
 			<Flex as="ol" align="center" gap="12" className={styles.breadcrumbList}>
 				{resolvedItems.map((item, index) => (
 					<li key={`${String(item.label)}-${index}`} aria-current={index === resolvedItems.length - 1 ? "page" : undefined}>

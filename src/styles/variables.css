@@ -44,5 +44,6 @@
   --lg-stress-secondary: #739F8C;
   --lg-stress-tertiary: #e0d4c3;
   --lg-stress-white: #FFF;
-  --lg-stress-links: #AA555C;
+  --lg-links-link: #E4727E;
+  --lg-links-active: #EDABB0;
 }

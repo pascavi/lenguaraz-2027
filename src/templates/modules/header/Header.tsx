@@ -1,13 +1,22 @@
 import { Flex, Logo, IconAsButton, Heading, Text } from "@/components";
+import { DesktopNav } from "./DesktopNav";
+import { MobileNav } from "./MobileNav";
 import styles from "./Header.module.css";
+
+const navLinks = [
+	{ label: "El festival", href: "/el-festival" },
+	{ label: "El programa", href: "/el-programa" },
+	{ label: "Los libros", href: "/los-libros" }
+];
 
 type Props = {
 	variant?: "default" | "home";
 	label?: React.ReactNode;
 	title?: React.ReactNode;
+	pathname?: string;
 };
 
-export const Header = ({ variant = "default", label, title }: Props) => {
+export const Header = ({ variant = "default", label, title, pathname }: Props) => {
 	const isHome = variant === "home";
 
 	return (
@@ -22,26 +31,14 @@ export const Header = ({ variant = "default", label, title }: Props) => {
 										<Logo />
 									</a>
 								</div>
-								<nav className={styles["utility-nav"]} aria-label="Menu">
-									<Flex as="ul" gap={{ sm: 16, lg: 24 }}>
-										<li>
-											<a href="/el-festival">El festival</a>
-										</li>
-										<li>
-											<a href="/el-programa">El programa</a>
-										</li>
-										<li>
-											<a href="/los-libros">Los libros</a>
-										</li>
-									</Flex>
-								</nav>
+								<DesktopNav links={navLinks} pathname={pathname} />
 							</Flex>
 							<Flex align="center" gap={{ sm: 20, lg: 24 }} aria-label="En redes sociales" flexGrow="0" className={styles.social}>
 								<IconAsButton codename="facebook" size="24" aria-label="Facebook" />
 								<IconAsButton codename="instagram" size="24" aria-label="Instagram" />
 								<IconAsButton codename="share" size="24" aria-label="Compartir" />
 							</Flex>
-							<IconAsButton codename="burger" size="24" aria-label="Menú" className={styles.burger} />
+							<MobileNav links={navLinks} burgerClassName={styles.burger} />
 						</Flex>
 					</Flex>
 					<Flex justify="between" align="center" className={styles.bottom} direction={isHome ? { sm: "column", md: "row" } : "row"}>

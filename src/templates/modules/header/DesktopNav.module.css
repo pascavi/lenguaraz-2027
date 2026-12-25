@@ -1,0 +1,26 @@
+.desktop-nav {
+	display: none;
+	a {
+		color: inherit;
+		text-decoration: none;
+		font-size: 1.6rem;
+		font-weight: 700;
+
+		&[aria-current] {
+			text-decoration: underline;
+			text-decoration-color: var(--lg-stress-tertiary);
+			text-decoration-thickness: 2px;
+			text-underline-offset: 0.6rem;
+		}
+	}
+
+	ul {
+		list-style: none;
+	}
+}
+
+@media (min-width: 768px) {
+	.desktop-nav {
+		display: block;
+	}
+}

@@ -1,5 +1,5 @@
 import { DetailsPage } from "@/templates";
-import { RichText } from "@/components";
+import { Content } from "./content";
 
 const Page = () => {
 	return (
@@ -10,43 +10,16 @@ const Page = () => {
 				content="Un espacio para celebrar la riqueza de las lenguas y la literatura de más allá de nuestras fronteras."
 			/>
 			<DetailsPage pathname="/el-festival" title="¿Qué es Lenguaraz?" label="Festival de literatura - Murcia" variant="narrow">
-				<RichText>
-					<h2>El festival</h2>
-					<p>
-						Es un festival de literatura en el que también trataremos temáticas como la lingüística, la traducción e interpretación, la
-						etnología del lenguaje, las ciencias de la comunicación, la política, el pensamiento y el arte.
-					</p>
-					<p>
-						Creemos firmemente que las lenguas han de ser puentes y no muros. Entendemos que las lenguas que existen en el mundo ensanchan
-						nuestra realidad y enriquecen nuestro pensamiento. Estamos convencidas de que, como dice el verso de{" "}
-						<a href="https://www.lacasaconlibros.com/" target="_blank" rel="noreferrer">
-							Luis Melgarejo
-						</a>
-						, «las lenguas son casas abiertas» y, por ello, <b>Lenguaraz</b> será un espacio de promoción de la lectura centrado en todo
-						lo que tenga que ver con las lenguas y las distintas formas de ver el mundo que nos da la diversidad lingüística.
-					</p>
-					<p>
-						<b>Lenguaraz</b> impulsará la lectura y la literatura organizando ponencias y diálogos con autores/as, editores/as,
-						traductores, críticos/as y otros/as profesionales del mundo del libro. Se promoverá la lectura en castellano pero también en
-						las lenguas cooficiales de España y, dado nuestro en foque plurilingüístico, acercaremos al público lector la riqueza de las
-						ediciones bilingües y de los mundo literarios más allá de nuestras fronteras.
-					</p>
-					<h3>Edición 2025, el italiano</h3>
-					<p>
-						Cada año, <b>Lenguaraz</b> tendrá una lengua invitada, de forma que ese universo lingüístico se convierta en el leitmotiv del
-						festival, entendiendo que la lectura y las letras españolas se enriquecen al ponerlas en relación con otras literaturas. En
-						esta <a href="/el-programa">primera edición</a>, la lengua invitada será el italiano, una de nuestras lenguas hermanas
-						mediterráneas, por lo que habrá ponencias sobre el estado editorial en este idioma, diálogos con autores italianos y
-						presentaciones de ediciones bilingües español-italiano.
-					</p>
-					<p>
-						<b>Lenguaraz</b> tendrá un fuerte compromiso social, que se manifestará en su esfuerzo de llevar la cultura allá donde más se
-						necesite.
-					</p>
-				</RichText>
+				<Content />
 			</DetailsPage>
 		</>
 	);
 };
 
 export default Page;
+
+// Detrás de lenguarazfest.com está La Fábrica de Ilusiones S.L., el equipo encargado de dar vida y gestionar este espacio. Para que sepas exactamente quiénes somos y puedas encontrarnos fácilmente si nos necesitas, aquí tienes nuestros datos: Quiénes somos: La Fábrica de Ilusiones S.L. CIF: B42791962 Dónde estamos: Calle Sociedad 10, 30004, Murcia.  Escríbenos: lenguarazfest@gmail.com  Si tienes cualquier pregunta, idea o simplemente quieres hablar con nosotros sobre el festival o la web, mándanos un correo sin dudarlo.
+
+// En esta página web nos tomamos muy en serio tu privacidad y tu derecho a navegar por internet de forma libre y anónima. Por ello, nuestra plataforma está diseñada bajo un estricto principio de cero recopilación de datos: en ningún momento almacenamos, procesamos ni registramos información personal de los usuarios, ni mucho menos la cedemos, vendemos o compartimos con terceros o redes publicitarias. Además, para garantizar una experiencia completamente transparente y libre de rastreo, este sitio web no hace uso de cookies —ni propias ni de terceros— ni de ninguna otra tecnología de seguimiento similar, permitiéndote acceder a todo el contenido de manera directa y sin necesidad de aceptar molestos avisos de privacidad.
+
+// Esta página web ha sido concebida y desarrollada con un firme compromiso hacia la inclusión digital, con el objetivo de ofrecer una experiencia accesible, clara y plenamente usable para el mayor número de personas posible, independientemente de sus capacidades, el dispositivo que utilicen o el contexto en el que naveguen. Para lograrlo, se han implementado rigurosamente las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1 en su nivel AA, asegurando aspectos fundamentales como un contraste de colores adecuado, una estructura semántica ordenada y la compatibilidad con lectores de pantalla y la navegación mediante teclado.

@@ -35,7 +35,7 @@
 }
 
 .default .bottom {
-	min-height: 22rem;
+	min-height: 18rem;
 }
 
 .heading {
@@ -48,23 +48,12 @@
 	}
 }
 
-.utility-nav {
-	display: none;
-	position: relative;
-	a {
-		color: inherit;
-		text-decoration: none;
-		font-size: 1.6rem;
-		font-weight: 700;
-	}
-
-	ul {
-		list-style: none;
-	}
-}
-
 .social {
 	display: none;
+}
+
+.burger {
+	margin-top: 0.3rem;
 }
 
 @media (max-width: 639px) {
@@ -83,9 +72,6 @@
 }
 
 @media (min-width: 768px) {
-	.utility-nav {
-		display: block;
-	}
 	.burger {
 		display: none;
 	}
@@ -101,19 +87,6 @@
 
 	.large .inner {
 		min-height: 46rem;
-	}
-
-	.utility-nav {
-		&::after {
-			content: "";
-			position: absolute;
-			left: -3.2rem;
-			top: 50%;
-			width: 3px;
-			height: 100%;
-			transform: translateY(-50%);
-			background-color: var(--lg-stress-tertiary);
-		}
 	}
 
 	.birds {
