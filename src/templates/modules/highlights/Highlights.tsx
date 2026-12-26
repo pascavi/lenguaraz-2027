@@ -53,9 +53,17 @@ export const Highlights = () => {
 							<br />
 							en el MUBAM
 						</Heading>
-						<button type="button" className={styles["hollow-button"]}>
+						<Text as="p" size="small">
+							Calle Obispo Frutos, 12, Murcia
+						</Text>
+						<a
+							className={styles["hollow-button"]}
+							href="https://maps.app.goo.gl/8LrxGvuHh6B2SwiL7"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
 							Cómo llegar
-						</button>
+						</a>
 					</Flex>
 				</Flex>
 			</Flex>

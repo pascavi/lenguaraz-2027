@@ -107,10 +107,12 @@
 
 /* Flex  classes */
 .grow-0 {
-	flex: 0;
+	flex-grow: 0;
+	flex-shrink: 0;
+	width: auto;
 }
 .grow-1 {
-	flex: 1;
+	flex-grow: 1;
 }
 .wrap {
 	flex-wrap: wrap;

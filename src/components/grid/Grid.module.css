@@ -598,6 +598,9 @@
 	.gap-80-for-xxl {
 		gap: 8rem;
 	}
+	.gap-96-for-xxl {
+		gap: 9.6rem;
+	}
 
 	.rows-gap-0-for-xxl {
 		row-gap: 0;
@@ -646,6 +649,9 @@
 	}
 	.rows-gap-80-for-xxl {
 		row-gap: 8rem;
+	}
+	.rows-gap-96-for-xxl {
+		row-gap: 9.6rem;
 	}
 
 	.cols-1-for-xxl {

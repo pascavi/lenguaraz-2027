@@ -15,10 +15,12 @@
 }
 
 .hollow-button {
+	text-align: center;
 	border: 2px solid var(--lg-surface-cold-foreground);
 	border-radius: 999px;
 	background: transparent;
 	color: var(--lg-surface-cold-foreground);
+	text-decoration: none;
 	font-family: var(--lg-body-font-family);
 	font-size: var(--lg-text-small-size);
 	font-weight: 600;

@@ -12,11 +12,16 @@
 	margin-top: 2.4rem;
 }
 
+.content [data-id="intro"] {
+	font-size: var(--lg-text-large-size);
+	line-height: var(--lg-text-large-line-height);
+}
+
 .content h2 {
 	margin: 4.8rem 0 2.4rem;
 	font-family: var(--lg-body-font-family);
-	font-size: var(--lg-heading-xlarge-size);
-	line-height: var(--lg-heading-xlarge-line-height);
+	font-size: var(--lg-heading-large-size);
+	line-height: var(--lg-heading-large-line-height);
 	font-weight: var(--lg-heading-xlarge-weight);
 }
 
@@ -27,8 +32,8 @@
 .content h3 {
 	margin: 4rem 0 1.6rem;
 	font-family: var(--lg-body-font-family);
-	font-size: var(--lg-heading-large-size);
-	line-height: var(--lg-heading-large-line-height);
+	font-size: var(--lg-heading-medium-size);
+	line-height: var(--lg-heading-medium-line-height);
 	font-weight: var(--lg-heading-large-weight);
 }
 

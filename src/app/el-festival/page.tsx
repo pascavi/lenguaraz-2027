@@ -1,5 +1,4 @@
-import { DetailsPage } from "@/templates";
-import { Content } from "./content";
+import { DetailsPage, Festival } from "@/templates";
 
 const Page = () => {
 	return (
@@ -10,7 +9,7 @@ const Page = () => {
 				content="Un espacio para celebrar la riqueza de las lenguas y la literatura de más allá de nuestras fronteras."
 			/>
 			<DetailsPage pathname="/el-festival" title="¿Qué es Lenguaraz?" label="Festival de literatura - Murcia" variant="narrow">
-				<Content />
+				<Festival />
 			</DetailsPage>
 		</>
 	);

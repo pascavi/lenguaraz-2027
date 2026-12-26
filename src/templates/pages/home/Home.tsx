@@ -1,4 +1,4 @@
-import { Header, Highlights, Authors, Program, Footer } from "@/templates";
+import { Header, Highlights, Authors, Summary, Footer } from "@/templates";
 import styles from "./Home.module.css";
 
 export const Home = () => {
@@ -8,7 +8,7 @@ export const Home = () => {
 			<div className={styles.container}>
 				<Highlights />
 				<Authors />
-				<Program />
+				<Summary />
 			</div>
 			<Footer />
 		</main>

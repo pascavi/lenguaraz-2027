@@ -1,8 +1,8 @@
 import { createElement, useMemo } from "react";
 import styles from "./Grid.module.css";
 
-type GapString = "0" | "4" | "8" | "12" | "16" | "20" | "24" | "32" | "36" | "40" | "48" | "56" | "60" | "64" | "72" | "80";
-type GapNumber = 0 | 4 | 8 | 12 | 16 | 20 | 24 | 32 | 36 | 40 | 48 | 56 | 60 | 64 | 72 | 80;
+type GapString = "0" | "4" | "8" | "12" | "16" | "20" | "24" | "32" | "36" | "40" | "48" | "56" | "60" | "64" | "72" | "80" | "96";
+type GapNumber = 0 | 4 | 8 | 12 | 16 | 20 | 24 | 32 | 36 | 40 | 48 | 56 | 60 | 64 | 72 | 80 | 96;
 type Gap = GapString | GapNumber;
 type ColumnString = "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12";
 type ColumnNumber = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;

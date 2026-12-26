@@ -89,6 +89,10 @@
 		min-height: 46rem;
 	}
 
+	.default .bottom {
+		min-height: 24rem;
+	}
+
 	.birds {
 		position: relative;
 		right: 10rem;

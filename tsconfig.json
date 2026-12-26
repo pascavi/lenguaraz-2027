@@ -38,6 +38,12 @@
       "@/templates": [
         "./src/templates"
       ],
+      "@/content": [
+        "./src/content"
+      ],
+      "@/content/*": [
+        "./src/content/*"
+      ],
       "@/settings": [
         "./src/settings"
       ],
