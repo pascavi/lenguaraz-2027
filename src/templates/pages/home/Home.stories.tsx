@@ -8,7 +8,7 @@ export default {
 	}
 };
 
-export const Default = {
+export const Page = {
 	args: {},
 	render: (args: Record<string, unknown>) => <Home {...args} />
 };

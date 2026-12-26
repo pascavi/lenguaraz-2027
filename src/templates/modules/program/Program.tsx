@@ -1,112 +1,48 @@
-import { Flex, Grid, Heading, Text } from "@/components";
+import { Flex, Grid, Heading, RichText, Text } from "@/components";
+import { PROGRAM_2027 } from "@/content/program-2027";
 import styles from "./Program.module.css";
-
-const program = [
-	{
-		day: "Jueves",
-		date: "4 Feb",
-		phase: "Prólogo",
-		sessions: [
-			{
-				title: "Reestructuración territorial y desigualdad social",
-				time: "Tarde - 18h",
-				participants: ["Pedro Baños", "Carmen Pujante"].join(", ")
-			}
-		]
-	},
-	{
-		day: "Viernes",
-		date: "5 Feb",
-		phase: "Nudo",
-		sessions: [
-			{
-				title: "Filosofía para mirar de cerca",
-				time: "Tarde - 18h",
-				participants: ["Juan Arnau", "Jorge Ollero"].join(", ")
-			}
-		]
-	},
-	{
-		day: "Sábado",
-		date: "6 Feb",
-		phase: "Nudo",
-		sessions: [
-			{
-				title: "Poéticas del cuerpo y la memoria",
-				time: "Mañana - 12h",
-				participants: ["Maram el Musri", "M. Ángeles Carnacea"].join(", ")
-			},
-			{
-				title: "Escrituras para habitar el presente",
-				time: "Tarde - 18h",
-				participants: ["Azahara Palomeque", "Miguel Ángel Hernández", "Marta Carnicero"].join(", ")
-			}
-		]
-	},
-	{
-		day: "Domingo",
-		date: "7 Feb",
-		phase: "Desenlace",
-		sessions: [
-			{
-				title: "Democracia, memoria y futuro",
-				time: "Tarde - 18h",
-				participants: ["Sami Naïr", "Mariola Urrea"].join(", ")
-			}
-		]
-	}
-];
 
 export const Program = () => {
 	return (
-		<section id="program" className={styles.program} aria-label="Program">
-			<Flex gap={{ sm: 32, md: 48 }} direction={{ sm: "column", md: "row" }} align="start">
-				<Flex cols={{ sm: 12, md: 2 }} direction="column" gap={{ sm: 20, md: 32 }} justify="start">
-					<Heading as="h3" size="xlarge" font="secondary" className={styles.heading}>
-						Programa
-					</Heading>
-					<Text as="p" size="small" className={styles["heading-description"]}>
-						Consulta las actividades, encuentros y sesiones previstas.
-					</Text>
-				</Flex>
-				<Flex cols={{ sm: 12, md: 10 }}>
-					<Grid className={styles.days} cols={{ sm: 1, lg: 2 }} gap={{ sm: 16, lg: 24 }} aria-label="Programa por días">
-						{program.map(day => (
-							<article className={styles.day} key={`${day.day}-${day.date}`}>
-								<header className={styles.dayHeader}>
-									<div className={styles.date}>
-										<Text as="span" size="small" font="secondary" transform="uppercase" bold>
-											{day.day}
-										</Text>
-										<Heading as="p" size="medium" font="secondary">
-											{day.date}
-										</Heading>
-									</div>
-									<Text as="span" size="tiny" transform="uppercase" bold className={styles.phase}>
-										{day.phase}
+		<Flex as="section" id="program" className={styles.program} direction="column" gap={{ sm: 32, lg: 56 }}>
+			<RichText>
+				<p>
+					Del 4 al 7 de febrero de 2027, <b>Lenguaraz</b> propone cuatro jornadas dedicadas a la literatura francesa y a conversaciones
+					sobre el territorio, la desigualdad social, la memoria, las poéticas del cuerpo y el futuro de la democracia.
+				</p>
+			</RichText>
+			<Grid cols={{ sm: 1, md: 2 }} gap={{ sm: 32, lg: 48 }} row-gap="24">
+				{PROGRAM_2027.flatMap((day, i) =>
+					day.sessions.map((session, j) => (
+						<Flex as="article" className={styles.session} cols={{ sm: 12, lg: 6 }} direction="column" gap="24" key={`${i}-${j}`}>
+							<Flex as="header" direction="column" gap="16">
+								<Flex direction="column" gap="4">
+									<Text as="p" size="small" bold transform="uppercase" className={styles.time}>
+										{day.day} {day.date} · {session.time}
 									</Text>
-								</header>
-
-								<div className={styles.sessions}>
-									{day.sessions.map((session, sessionIndex) => (
-										<div className={styles.session} key={`${session.title}-${sessionIndex}`}>
-											<Text as="p" size="small" bold transform="uppercase" className={styles.time}>
-												{session.time}
-											</Text>
-											<Heading as="h4" size="small" font="secondary" className={styles.sessionTitle}>
-												{session.title}
-											</Heading>
-											<Text as="p" size="regular" className={styles.participants}>
-												{session.participants}
-											</Text>
-										</div>
+									<Heading as="h2" size="small" font="secondary">
+										{session.title}
+									</Heading>
+									<Text as="p" size="regular" className={styles.speakersList}>
+										{session.speakers.map(speaker => speaker.name).join(", ")}
+									</Text>
+								</Flex>
+								<Flex as="ul" className={styles.speakers} gap="12">
+									{session.speakers.map((speaker, speakerIndex) => (
+										<Flex as="li" className={styles.speaker} direction="column" gap={4} key={`${speaker.name}-${speakerIndex}`}>
+											<img src={speaker.picture} alt="" width={400} height={400} loading="lazy" />
+										</Flex>
 									))}
-								</div>
-							</article>
-						))}
-					</Grid>
-				</Flex>
-			</Flex>
-		</section>
+								</Flex>
+							</Flex>
+
+							<Text as="p" size="regular" className={styles["teaser-text"]}>
+								{session.teaser}
+							</Text>
+						</Flex>
+					))
+				)}
+			</Grid>
+		</Flex>
 	);
 };

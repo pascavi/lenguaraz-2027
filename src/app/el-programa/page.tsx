@@ -1,4 +1,5 @@
 import { DetailsPage, Program } from "@/templates";
+
 const Page = () => {
 	return (
 		<>

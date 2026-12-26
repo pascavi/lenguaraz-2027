@@ -14,7 +14,7 @@ export const Footer = () => {
 	return (
 		<footer className={styles.footer}>
 			<div className={styles.container}>
-				<Flex direction={{ sm: "column", md: "row" }} className={styles.inner} justify="between" align="start" gap={{ sm: 40, md: 80 }}>
+				<Flex direction={{ sm: "column", md: "row" }} className={styles.inner} justify="between" align="start" gap={{ sm: 56, md: 80 }}>
 					<nav className={styles["info-nav"]} aria-labelledby="footer-more-info">
 						<p id="footer-more-info" className={styles.label}>
 							Más información:

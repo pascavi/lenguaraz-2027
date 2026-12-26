@@ -3,7 +3,7 @@ import { RichText } from "@/components";
 export const Content = () => {
 	return (
 		<RichText>
-			<h2>El festival</h2>
+			{/* <h2>El festival</h2> */}
 			<p>
 				Es un festival de literatura en el que también trataremos temáticas como la lingüística, la traducción e interpretación, la etnología
 				del lenguaje, las ciencias de la comunicación, la política, el pensamiento y el arte.
@@ -35,7 +35,7 @@ export const Content = () => {
 				</picture>
 			</p>
 
-			<h3>Noviembre 2025, el italiano</h3>
+			<h2>Noviembre 2025, el italiano</h2>
 			<p>
 				La primera edición de <b>Lenguaraz</b> se celebró en Murcia del 5 al 9 de noviembre de 2025, con el italiano, una de nuestras lenguas
 				hermanas mediterráneas, como protagonista. El Museo de Bellas Artes acogió buena parte de un programa que llegó también al Centro
@@ -46,7 +46,7 @@ export const Content = () => {
 				fenómeno Elena Ferrante, cuentacuentos, una fiesta flamenca y una charla sobre viejos y nuevos autoritarismos. Nos acompañaron, entre
 				otras voces, Lola López Mondéjar, Miguel Ángel Hernández, Valentina Colonna, Steven Forti y Enric Juliana.
 			</p>
-			<h3>Febrero 2027, el francés</h3>
+			<h2>Febrero 2027, el francés</h2>
 			<p>
 				La segunda edición de <b>Lenguaraz</b> se celebrará del 4 al 7 de febrero de 2027 en el Museo de Bellas Artes de Murcia (MUBAM), con
 				el francés como lengua protagonista. Serán cuatro días para conversar sobre territorio y desigualdad social, filosofía, poéticas del
