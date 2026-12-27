@@ -46,6 +46,11 @@
 }
 
 .xs {
+	font-size: var(--lg-text-xsmall-size);
+	line-height: var(--lg-text-xsmall-line-height);
+}
+
+.xxs {
 	font-size: var(--lg-text-tiny-size);
 	line-height: var(--lg-text-tiny-line-height);
 }

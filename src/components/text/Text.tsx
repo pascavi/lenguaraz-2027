@@ -2,7 +2,7 @@ import { useMemo, createElement } from "react";
 import styles from "./Text.module.css";
 
 type Props = {
-	size?: "xlarge" | "large" | "regular" | "small" | "tiny"; // 24, 18, 16, 14, 12
+	size?: "xlarge" | "large" | "regular" | "small" | "xsmall" | "tiny"; // 24, 18, 16, 14, 14, 12
 	as?: "span" | "p" | "div";
 	font?: "primary" | "secondary";
 	text?: string;
@@ -37,4 +37,4 @@ export function Text(props: Props) {
 	return createElement(as, { className: classNames }, text || children);
 }
 
-const CLASSNAMES = { xlarge: "xl", large: "lg", regular: "md", small: "sm", tiny: "xs" };
+const CLASSNAMES = { xlarge: "xl", large: "lg", regular: "md", small: "sm", xsmall: "xs", tiny: "xxs" };

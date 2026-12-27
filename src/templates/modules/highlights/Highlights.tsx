@@ -12,7 +12,7 @@ export const Highlights = () => {
 								El festival
 							</Heading>
 							<Flex direction="column" gap="8">
-								<Text as="p" size="large">
+								<Text as="p" size="regular">
 									<b>Lenguaraz</b> es un festival para celebrar la riqueza de las lenguas. Es un festival para disfrutar de la
 									literatura escrita más allá de nuestras fronteras, es un espacio para degustar jugosas conversaciones literarias,
 									dulces recitales y sabrosos debates.
@@ -27,10 +27,10 @@ export const Highlights = () => {
 								2ª Edición, le français
 							</Heading>
 							<Flex direction="column" gap="8">
-								<Text as="p" size="large">
+								<Text as="p" size="regular">
 									Lenguaraz 2027 se celebrará del <b>4 al 7 de febrero</b> en el Museo de Bellas Artes de Murcia (MUBAM).
 								</Text>
-								<Text as="p" size="large">
+								<Text as="p" size="regular">
 									Cada edición de Lenguaraz tiene una lengua como protagonista, esta segunda edición estará dedicada al{" "}
 									<b>francés</b>.
 								</Text>

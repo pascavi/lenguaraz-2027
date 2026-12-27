@@ -15,6 +15,7 @@
 .content [data-id="intro"] {
 	font-size: var(--lg-text-large-size);
 	line-height: var(--lg-text-large-line-height);
+	margin-bottom: 4rem;
 }
 
 .content h2 {
@@ -43,6 +44,9 @@
 	text-decoration-thickness: 2px;
 	text-underline-offset: 0.3rem;
 	color: var(--lg-links-link);
+	font-size: var(--lg-text-small-size);
+	position: relative;
+	top: -0.1rem;
 	&:active,
 	&:hover {
 		color: var(--lg-links-active);

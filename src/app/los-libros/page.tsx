@@ -1,16 +1,15 @@
-import { DetailsPage } from "@/templates";
-import { RichText } from "@/components";
+import { Books, DetailsPage } from "@/templates";
 
 const Page = () => {
 	return (
 		<>
-			<title>Los libros | Festival de literatura Lenguaraz</title>
-			<meta name="description" content="Los libros y autores invitados del Festival de literatura Lenguaraz." />
-			<DetailsPage pathname="/los-libros" title="Los libros" label="Segunda edición - Febrero 2027" variant="narrow">
-				<RichText>
-					<h2>Ediciones para leer y compartir</h2>
-					<p>La selección de libros y autores se publicará próximamente como parte del programa de esta edición.</p>
-				</RichText>
+			<title>Los libros del festival</title>
+			<meta
+				name="description"
+				content="Listado de los libros que presentaremos o comentaremos durante la primera edición del festival Lenguaraz."
+			/>
+			<DetailsPage pathname="/los-libros" title="Los libros" label="Segunda edición - Feb. 2027" variant="narrow">
+				<Books />
 			</DetailsPage>
 		</>
 	);

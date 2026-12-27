@@ -41,7 +41,7 @@ export const Summary = () => {
 											<Heading as="h4" size="small" font="secondary" className={styles.sessionTitle}>
 												{session.title}
 											</Heading>
-											<Text as="p" size="regular" className={styles.speakers}>
+											<Text as="p" size="small" className={styles.speakers}>
 												{session.speakers.map(speaker => speaker.name).join(", ")}
 											</Text>
 										</div>

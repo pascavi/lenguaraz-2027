@@ -10,7 +10,7 @@ export const Component = {
 	argTypes: {
 		size: {
 			control: { type: "select" },
-			options: ["xlarge", "large", "regular", "small", "tiny"]
+			options: ["xlarge", "large", "regular", "small", "xsmall", "tiny"]
 		}
 	}
 };
@@ -23,6 +23,7 @@ export const Showcase = {
 			<Text size="large">This the text large type 18px</Text>
 			<Text size="regular">This the text regular type 16px</Text>
 			<Text size="small">This the text small type 14px</Text>
+			<Text size="xsmall">This the text xsmall type 14px</Text>
 			<Text size="tiny">This the text tiny type 12px</Text>
 		</div>
 	)

@@ -6,7 +6,7 @@ export const Program = () => {
 	return (
 		<Flex as="section" id="program" className={styles.program} direction="column" gap={{ sm: 32, md: 56 }}>
 			<RichText>
-				<p data-id="intro">
+				<p>
 					Del 4 al 7 de febrero de 2027, <b>Lenguaraz</b> propone cuatro jornadas dedicadas a la literatura francesa y a conversaciones
 					sobre el territorio, la desigualdad social, la memoria, las poéticas del cuerpo y el futuro de la democracia.
 				</p>
@@ -43,7 +43,7 @@ export const Program = () => {
 								</Flex>
 							</Flex>
 
-							<Text as="p" size="regular" className={styles["teaser-text"]}>
+							<Text as="p" size="small" className={styles["teaser-text"]}>
 								{session.teaser}
 							</Text>
 						</Flex>

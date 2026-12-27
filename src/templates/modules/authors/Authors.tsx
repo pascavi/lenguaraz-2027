@@ -40,10 +40,10 @@ export const Authors = () => {
 									<img src={author.image} alt={`Retrato de ${author.name}`} width={400} height={400} loading="lazy" />
 								</div>
 								<Flex direction="column" gap="4">
-									<Text as="p" size="regular" bold>
+									<Text as="p" size="small" bold>
 										{author.name}
 									</Text>
-									<Text as="p" size="small" className={styles["author-title"]}>
+									<Text as="p" size="xsmall" className={styles["author-title"]}>
 										{author.title}
 									</Text>
 								</Flex>

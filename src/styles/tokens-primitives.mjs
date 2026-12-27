@@ -12,7 +12,7 @@ const color = {
 	orange: {
 		base: { value: "#F9E2BE" },
 		light: { value: "#fcedd6" },
-		dark: { value: "#e0d4c3" }
+		dark: { value: "#BAAA8E" }
 	},
 	black: {
 		base: { value: "#000" },

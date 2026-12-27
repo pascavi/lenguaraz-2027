@@ -4,6 +4,7 @@ export * from "./modules/highlights/Highlights";
 export * from "./modules/authors/Authors";
 export * from "./modules/summary/Summary";
 export * from "./modules/program/Program";
+export * from "./modules/books/Books";
 export * from "./modules/festival/Festival";
 export * from "./pages/home/Home";
 export * from "./pages/details-page/DetailsPage";

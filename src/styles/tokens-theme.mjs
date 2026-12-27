@@ -13,20 +13,24 @@ const lg = {
 			line_height: { value: "{font.line_height.large}", type: "fontSize" }
 		},
 		large: {
-			size: { value: "{font.size.18}", type: "fontSize" },
+			size: { value: "{font.size.20}", type: "fontSize" },
 			line_height: { value: "{font.line_height.large}", type: "fontSize" }
 		},
 		regular: {
-			size: { value: "{font.size.16}", type: "fontSize" },
+			size: { value: "{font.size.18}", type: "fontSize" },
 			line_height: { value: "{font.line_height.large}", type: "fontSize" }
 		},
 		small: {
-			size: { value: "{font.size.14}", type: "fontSize" },
+			size: { value: "{font.size.16}", type: "fontSize" },
 			line_height: { value: "{font.line_height.large}", type: "fontSize" }
+		},
+		xsmall: {
+			size: { value: "{font.size.14}", type: "fontSize" },
+			line_height: { value: "{font.line_height.small}", type: "fontSize" }
 		},
 		tiny: {
 			size: { value: "{font.size.12}", type: "fontSize" },
-			line_height: { value: "{font.line_height.large}", type: "fontSize" }
+			line_height: { value: "{font.line_height.small}", type: "fontSize" }
 		}
 	},
 

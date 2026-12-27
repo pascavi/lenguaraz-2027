@@ -5,7 +5,7 @@ const Page = () => {
 		<>
 			<title>Programa | Festival de literatura Lenguaraz</title>
 			<meta name="description" content="Programa de actividades y encuentros del Festival de literatura Lenguaraz." />
-			<DetailsPage pathname="/el-programa" title="El programa" label="Segunda edición - El francés">
+			<DetailsPage pathname="/el-programa" title="El programa" label="Segunda edición - FEB. 2027">
 				<Program />
 			</DetailsPage>
 		</>
