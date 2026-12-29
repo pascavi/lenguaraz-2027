@@ -1,0 +1,10 @@
+.project {
+	width: 100%;
+}
+
+/* Keeps the #agradecimientos target clear of the fixed mobile menu */
+@media (max-width: 767px) {
+	.project h2 {
+		scroll-margin-top: 8rem;
+	}
+}

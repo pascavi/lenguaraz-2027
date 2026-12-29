@@ -6,5 +6,7 @@ export * from "./modules/summary/Summary";
 export * from "./modules/program/Program";
 export * from "./modules/books/Books";
 export * from "./modules/festival/Festival";
+export * from "./modules/project/Project";
+export * from "./modules/website/Website";
 export * from "./pages/home/Home";
 export * from "./pages/details-page/DetailsPage";

@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/05l8se-i6d04t.css","style"]
+:HL["/_next/static/chunks/0v6e-35j6hqm2.css","style"]
+:HL["/fonts/poppins.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/poppins-semibold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/fraunces.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"la-web","h":96,"c":"$Q2"}]]
+0:{"b":"uihO14JXPCmhlaKQBi_qr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

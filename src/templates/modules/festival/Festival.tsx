@@ -5,7 +5,7 @@ export const Festival = () => {
 	return (
 		<section className={styles.festival} aria-label="El festival">
 			<RichText>
-				<p data-id="intro">
+				<p>
 					Es un festival de literatura en el que también trataremos temáticas como la lingüística, la traducción e interpretación, la
 					etnología del lenguaje, las ciencias de la comunicación, la política, el pensamiento y el arte.
 				</p>

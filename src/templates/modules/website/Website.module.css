@@ -1,0 +1,20 @@
+.website {
+	width: 100%;
+}
+
+.website .green-card {
+	width: fit-content;
+	max-width: 100%;
+	padding: 2.4rem;
+	border-radius: 16px;
+	background-color: var(--lg-surface-cold-background);
+	color: var(--lg-surface-cold-foreground);
+	list-style: none;
+}
+
+/* Keeps the #privacidad and #accesibilidad targets clear of the fixed mobile menu */
+@media (max-width: 767px) {
+	.website h2 {
+		scroll-margin-top: 8rem;
+	}
+}

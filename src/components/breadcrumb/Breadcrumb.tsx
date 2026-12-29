@@ -31,5 +31,7 @@ export const Breadcrumb = ({ pathname, items, className }: Props) => {
 export const BREADCRUMBS: Record<string, BreadcrumbItem[]> = {
 	"/el-festival": [{ label: "Inicio", href: "/" }, { label: "El festival" }],
 	"/los-libros": [{ label: "Inicio", href: "/" }, { label: "Los libros" }],
-	"/el-programa": [{ label: "Inicio", href: "/" }, { label: "El programa" }]
+	"/el-programa": [{ label: "Inicio", href: "/" }, { label: "El programa" }],
+	"/el-proyecto": [{ label: "Inicio", href: "/" }, { label: "El proyecto" }],
+	"/la-web": [{ label: "Inicio", href: "/" }, { label: "Sobre esta web" }]
 };
