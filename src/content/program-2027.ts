@@ -6,12 +6,13 @@ export const PROGRAM_2027 = [
 		sessions: [
 			{
 				title: "Voces fronterizas: poesía y memoria",
-				slot: "mañana",
-				time: "12:00",
+				slot: "tarde",
+				time: "18:00",
 				teaser: "Maram el Masri y M. Ángeles Carnacea conversan sobre los poemas nacidos de la memoria, la lengua y las experiencias que cruzan fronteras, identidades y generaciones.",
+				host: "Constanza Sánchez",
 				speakers: [
-					{ name: "Maram el Musri", picture: "/images/maram-el-musri.jpg" },
-					{ name: "M. Ángeles Carnacea", picture: "/images/m-angeles-carnacea.jpg" }
+					{ name: "Maram el Masri", picture: "maram-el-masri.jpg" },
+					{ name: "M. Ángeles Carnacea", picture: "m-angeles-carnacea.jpg" }
 				]
 			}
 		]
@@ -24,11 +25,12 @@ export const PROGRAM_2027 = [
 			{
 				title: "Reestructuración territorial y desigualdad social",
 				slot: "tarde",
-				time: "18:00",
+				time: "17:00",
 				teaser: "Una reflexión sobre cómo las decisiones territoriales profundizan las brechas sociales y afectan a comunidades concretas, con propuestas para entender la desigualdad desde sus relaciones espaciales y políticas.",
+				host: "Constanza Sánchez",
 				speakers: [
-					{ name: "Pedro Baños", picture: "/images/pedro-banos.jpg" },
-					{ name: "Carmen Pujante", picture: "/images/carmen-pujante.jpg" }
+					{ name: "Pedro Baños", picture: "pedro-banos.jpg" },
+					{ name: "Carmen Pujante", picture: "carmen-pujante.jpg" }
 				]
 			}
 		]
@@ -41,11 +43,12 @@ export const PROGRAM_2027 = [
 			{
 				title: "Filosofía para mirar de cerca",
 				slot: "tarde",
-				time: "18:00",
+				time: "17:00",
 				teaser: "Una conversación sobre el valor de observar con atención la vida cotidiana, las dudas y los gestos que habitamos, para recuperar una filosofía cercana, crítica y capaz de orientarnos.",
+				host: "Constanza Sánchez",
 				speakers: [
-					{ name: "Juan Arnau", picture: "/images/juan-arnau.jpg" },
-					{ name: "Jorge Ollero", picture: "/images/jorge-ollero.jpg" }
+					{ name: "Juan Arnau", picture: "juan-arnau.jpg" },
+					{ name: "Jorge Ollero", picture: "jorge-ollero.jpg" }
 				]
 			}
 		]
@@ -60,6 +63,7 @@ export const PROGRAM_2027 = [
 				slot: "mañana",
 				time: "12:00",
 				teaser: "Una propuesta para acercar a los más pequeños al placer de escuchar, imaginar y crear historias a través del juego, las palabras y la lectura compartida.",
+				host: "Constanza Sánchez",
 				speakers: []
 			},
 			{
@@ -67,9 +71,10 @@ export const PROGRAM_2027 = [
 				slot: "tarde",
 				time: "17:30",
 				teaser: "Maylis de Kerangal y Miguel Ángel Hernández exploran cómo la literatura convierte el cuerpo, las emociones y las experiencias individuales en imágenes capaces de abrir nuevas formas de mirar el mundo.",
+				host: "Constanza Sánchez",
 				speakers: [
-					{ name: "Maylis de Kerangal", picture: "/images/maylis-de-kerangal.jpg" },
-					{ name: "Miguel Ángel Hernández", picture: "/images/miguel-angel-hernandez.jpg" }
+					{ name: "Maylis de Kerangal", picture: "maylis-de-kerangal.jpg" },
+					{ name: "Miguel Ángel Hernández", picture: "miguel-angel-hernandez.jpg" }
 				]
 			},
 			{
@@ -77,9 +82,10 @@ export const PROGRAM_2027 = [
 				slot: "tarde",
 				time: "18:45",
 				teaser: "Azahara Palomeque y Marta Carnicero conversan sobre el oficio de escribir hoy: entre la memoria, la lengua, la realidad cotidiana y las preguntas que atraviesan a una nueva generación de lectoras y lectores.",
+				host: "Constanza Sánchez",
 				speakers: [
-					{ name: "Azahara Palomeque", picture: "/images/azahara-palomeque.jpg" },
-					{ name: "Marta Carnicero", picture: "/images/marta-carnicero.jpg" }
+					{ name: "Azahara Palomeque", picture: "azahara-palomeque.jpg" },
+					{ name: "Marta Carnicero", picture: "marta-carnicero.jpg" }
 				]
 			}
 		]
@@ -94,9 +100,10 @@ export const PROGRAM_2027 = [
 				slot: "mañana",
 				time: "12:00",
 				teaser: "Sami Naïr y Mariola Urrea reflexionan sobre el presente democrático desde la memoria histórica, la ciudadanía y los desafíos que marcan el horizonte político de las próximas generaciones.",
+				host: "Constanza Sánchez",
 				speakers: [
-					{ name: "Sami Naïr", picture: "/images/sami-nair.jpg" },
-					{ name: "Mariola Urrea", picture: "/images/mariola-urrea.jpg" }
+					{ name: "Sami Naïr", picture: "sami-nair.jpg" },
+					{ name: "Mariola Urrea", picture: "mariola-urrea.jpg" }
 				]
 			}
 		]

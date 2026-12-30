@@ -37,7 +37,7 @@ export const Program = () => {
 								<Flex as="ul" className={styles.speakers} gap="12" flexGrow="0" align="start">
 									{session.speakers.map((speaker, speakerIndex) => (
 										<li className={styles.speaker} key={`${speaker.name}-${speakerIndex}`}>
-											<img src={speaker.picture} alt="" width={400} height={400} loading="lazy" />
+											<img src={`/images/authors/${speaker.picture}`} alt="" width={400} height={400} loading="lazy" />
 										</li>
 									))}
 								</Flex>

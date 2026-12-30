@@ -1,0 +1,111 @@
+import { execFileSync } from "node:child_process";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { DOMParser, XMLSerializer, type Element } from "@xmldom/xmldom";
+import sharp from "sharp";
+import { PROGRAM_2027 } from "../src/content/program-2027";
+
+type Session = (typeof PROGRAM_2027)[number]["sessions"][number];
+
+const promoDir = join(__dirname, "..", "promo");
+const template = readFileSync(join(promoDir, "promo.svg"), "utf8");
+const windowsInkscape = join(process.env.ProgramFiles ?? "C:\\Program Files", "Inkscape", "bin", "inkscape.com");
+const inkscapeCli = process.platform === "win32" && existsSync(windowsInkscape) ? windowsInkscape : "inkscape";
+const svg = "http://www.w3.org/2000/svg";
+const inkscape = "http://www.inkscape.org/namespaces/inkscape";
+const sodipodi = "http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd";
+
+// Portrait bounds in each clip path's local coordinates.
+const slots = [
+	{ image: "image1-3", group: "g39", label: "tspan9", x: 17, y: -26, width: 142, height: 141 },
+	{ image: "image1-6", group: "g40", label: "tspan9-0", x: 116, y: 42, width: 139, height: 141 }
+];
+
+function wrap(text: string, limit: number) {
+	const lines: string[] = [];
+	for (const word of text.split(/\s+/)) {
+		const last = lines.at(-1);
+		if (!last || last.length + word.length + 1 > limit) lines.push(word);
+		else lines[lines.length - 1] += ` ${word}`;
+	}
+	return lines;
+}
+
+function setLines(text: Element, lines: string[], x: number, y: number, size: number, anchor: "start" | "end", weight: number) {
+	text.textContent = "";
+	text.setAttribute("x", String(x));
+	text.setAttribute("y", String(y));
+	text.setAttribute("style", `font:${weight} ${size}px Poppins;text-anchor:${anchor};line-height:1.3`);
+	for (const [index, line] of lines.entries()) {
+		const row = text.ownerDocument.createElementNS(svg, "tspan");
+		row.setAttribute("x", String(x));
+		row.setAttribute("y", String(y + index * size * 1.3));
+		row.setAttributeNS(sodipodi, "sodipodi:role", "line");
+		row.textContent = line;
+		text.appendChild(row);
+	}
+}
+
+async function generate(date: string, { time, title, speakers, host, teaser }: Session) {
+	if (speakers.length > slots.length) throw new Error(`Not enough portrait slots for ${title}`);
+	const name = `promo-${date.toLowerCase().replace(" ", "-")}-${time.replace(":", "")}`;
+	const doc = new DOMParser().parseFromString(template, "image/svg+xml");
+	function field(id: string) {
+		const element = doc.getElementById(id);
+		if (!element) throw new Error(`Missing #${id} in promo.svg`);
+		return element;
+	}
+
+	const layer = field("layer1");
+	layer.removeChild(field("image1")); // Hidden sample behind the background.
+	field("svg1").setAttributeNS(sodipodi, "sodipodi:docname", `${name}.svg`);
+	field("svg1").setAttributeNS(inkscape, "inkscape:export-filename", `${name}.png`);
+	field("tspan3").textContent = `${date}. ${time}h`;
+	field("tspan99").textContent = `Modera: ${host}`;
+	field("g12-3").removeAttribute("transform");
+	const lines = wrap(`"${title}"`, 23);
+	setLines(field("text4-6"), lines, 272.9, 62, lines.length > 2 ? 8 : 9.5, "end", 600);
+
+	for (const [index, slot] of slots.entries()) {
+		const image = field(slot.image);
+		const speaker = speakers[index];
+		if (!speaker) {
+			layer.removeChild(image);
+			field("g42").removeChild(field(slot.group));
+			continue;
+		}
+		field(slot.label).textContent = speaker.name;
+		const photo = await sharp(join(__dirname, "..", "public", "images", speaker.picture))
+			.autoOrient()
+			.grayscale()
+			.jpeg({ quality: 95 })
+			.toBuffer();
+		image.removeAttributeNS(inkscape, "export-filename");
+		image.setAttributeNS("http://www.w3.org/1999/xlink", "xlink:href", `data:image/jpeg;base64,${photo.toString("base64")}`);
+		for (const key of ["x", "y", "width", "height"] as const) image.setAttribute(key, String(slot[key]));
+		image.setAttribute("preserveAspectRatio", "xMidYMid slice");
+	}
+
+	if (speakers.length < 2) layer.removeChild(field("path38-1-5-8-5-8-7-5-2"));
+	if (!speakers.length) {
+		const text = doc.createElementNS(svg, "text");
+		text.setAttribute("id", "teaser");
+		setLines(text, wrap(teaser, 40), 28, 135, 9, "start", 400);
+		layer.appendChild(text);
+	}
+
+	writeFileSync(join(promoDir, `${name}.svg`), new XMLSerializer().serializeToString(doc));
+	execFileSync(inkscapeCli, [`${name}.svg`, `--export-filename=${name}.png`, "--export-area-page", "--export-dpi=120"], {
+		cwd: promoDir,
+		stdio: "inherit"
+	});
+	process.stdout.write(`${name}.svg, ${name}.png\n`);
+}
+
+async function main() {
+	for (const { date, sessions } of PROGRAM_2027) {
+		for (const session of sessions) await generate(date, session);
+	}
+}
+
+void main();

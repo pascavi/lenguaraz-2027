@@ -4,6 +4,8 @@
 	"private": true,
 	"scripts": {
 		"dev": "next dev",
+		"promo": "tsx scripts/generate.ts",
+		"thumbnails": "tsx scripts/author-thumbnails.ts",
 		"tokens": "npx style-dictionary build -c src/styles/style-dictionary.mjs --verbose",
 		"storybook": "storybook dev -p 6006",
 		"build-storybook": "storybook build",
@@ -23,6 +25,7 @@
 		"@types/node": "^26.6.12",
 		"@types/react": "19.3.3",
 		"@types/react-dom": "^19.3.0",
+		"@xmldom/xmldom": "^0.9.12",
 		"eslint": "^10.17.0",
 		"eslint-plugin-storybook": "^11.0.5",
 		"globals": "^17.15.0",
@@ -30,9 +33,11 @@
 		"jest-environment-jsdom": "^30.5.2",
 		"prettier": "^3.10.2",
 		"serve": "^14.2.8",
+		"sharp": "^0.35.6",
 		"storybook": "^11.0.5",
 		"style-dictionary": "^5.8.0",
 		"ts-jest": "^29.4.15",
+		"tsx": "^4.23.18",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.75.0",
 		"vite": "latest"

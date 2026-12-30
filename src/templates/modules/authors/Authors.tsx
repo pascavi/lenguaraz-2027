@@ -26,7 +26,13 @@ export const Authors = () => {
 						{AUTHORS_2027.map((author, index) => (
 							<Flex as="li" direction="column" gap="16" className={styles["author-card"]} key={`${author.name}-${index}`}>
 								<div className={styles["author-image"]}>
-									<img src={author.image} alt={`Retrato de ${author.name}`} width={400} height={400} loading="lazy" />
+									<img
+										src={`/images/authors/${author.image}`}
+										alt={`Retrato de ${author.name}`}
+										width={400}
+										height={400}
+										loading="lazy"
+									/>
 								</div>
 								<Flex direction="column" gap="4">
 									<Text as="p" size="small" bold>
