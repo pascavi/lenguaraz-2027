@@ -5,4 +5,4 @@
 :HL["/fonts/fraunces.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"la-web","h":96,"c":"$Q2"}]]
-0:{"b":"sFXp8tViFqVezLqojmBz4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VZ7avlOGowtrFXBdM8pqk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

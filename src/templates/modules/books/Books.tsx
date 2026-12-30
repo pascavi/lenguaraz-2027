@@ -1,5 +1,5 @@
 import { Flex, Grid, Heading, Text } from "@/components";
-import { BOOKS_2025 } from "@/content/books-2025";
+import { BOOKS_2027 } from "@/content/books-2027";
 import styles from "./Books.module.css";
 
 export const Books = () => {
@@ -10,7 +10,7 @@ export const Books = () => {
 				librería de confianza, Educania , cerca del teatro Romea.
 			</Text>
 			<Grid cols={{ sm: 1, lg: 2 }} gap={{ sm: 24, md: 80 }} rowsGap={{ sm: 24, md: 48 }}>
-				{BOOKS_2025.map(book => (
+				{BOOKS_2027.map(book => (
 					<Flex as="article" direction="column" className={styles.card} key={book.title} gap="24">
 						<Flex gap={{ sm: 16, md: 20 }} align="center">
 							<div className={styles.cover}>

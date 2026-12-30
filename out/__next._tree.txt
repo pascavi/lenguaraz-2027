@@ -5,4 +5,4 @@
 :HL["/fonts/poppins-semibold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/fraunces.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"sFXp8tViFqVezLqojmBz4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VZ7avlOGowtrFXBdM8pqk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

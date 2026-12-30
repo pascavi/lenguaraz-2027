@@ -9,11 +9,7 @@ const authorsDir = join(imagesDir, "authors");
 async function main() {
 	await mkdir(authorsDir, { recursive: true });
 	for (const { image } of AUTHORS_2027) {
-		await sharp(join(imagesDir, image))
-			.autoOrient()
-			.resize(300, 300, { fit: "cover" })
-			.jpeg({ quality: 90 })
-			.toFile(join(authorsDir, image));
+		await sharp(join(imagesDir, image)).autoOrient().resize(300, 300, { fit: "cover" }).jpeg({ quality: 90 }).toFile(join(authorsDir, image));
 		process.stdout.write(`${image}\n`);
 	}
 }
