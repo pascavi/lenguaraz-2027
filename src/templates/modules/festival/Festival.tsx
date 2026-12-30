@@ -30,9 +30,6 @@ export const Festival = () => {
 					<br />
 					<b>Lenguaraz</b> tendrá un fuerte compromiso social, que se manifestará en su esfuerzo de llevar la cultura allá donde más se
 					necesite.
-					<picture>
-						<img src="/svg/isotipo.svg" alt="Isotipo de Lenguaraz" width="300" data-id="isotipo" />
-					</picture>
 				</p>
 				<h2>Noviembre 2025, el italiano</h2>
 				<p>

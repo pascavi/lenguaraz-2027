@@ -34,8 +34,8 @@ export const Footer = () => {
 						</Grid>
 					</nav>
 
-					<Flex direction="column" gap="24" className={styles.support} cols="6">
-						<Flex align="center" flexWrap className={styles.logos}>
+					<Flex direction="column" gap="32" className={styles.support} cols={{ sm: 12, md: 7, xl: 5 }}>
+						<Flex align="center" flexWrap className={styles.logos} gap={{ sm: 16, lg: 32 }}>
 							<img
 								src="/images/logos/mubam.png"
 								alt="Museo de Bellas Artes de Murcia"
@@ -52,7 +52,18 @@ export const Footer = () => {
 								height={48}
 								loading="lazy"
 							/>
-							<div className={styles["culture-logos"]}>
+							<img
+								className={styles["caja-rural"]}
+								src="/images/logos/caja-rural.png"
+								alt="Caja Rural"
+								title="Caja Rural"
+								width={61}
+								height={48}
+								loading="lazy"
+							/>
+						</Flex>
+						<Flex direction={{ sm: "column", lg: "row" }} gap="16">
+							<Flex className={styles["culture-logos"]} gap="8">
 								<img
 									src="/images/logos/ministerio.jpg"
 									alt="Ministerio de Cultura, Gobierno de España"
@@ -69,12 +80,12 @@ export const Footer = () => {
 									height={150}
 									loading="lazy"
 								/>
-							</div>
+							</Flex>
+							<Flex className={styles.grant}>
+								Este proyecto ha recibido una ayuda del Ministerio de Cultura a través de la Dirección General del Libro, del Cómic y
+								de la Lectura.
+							</Flex>
 						</Flex>
-						<p className={styles.grant}>
-							Este proyecto ha recibido una ayuda del Ministerio de Cultura a través de la Dirección General del Libro, del Cómic y de
-							la Lectura.
-						</p>
 					</Flex>
 				</Flex>
 			</div>

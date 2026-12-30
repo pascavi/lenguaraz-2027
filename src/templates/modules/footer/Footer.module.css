@@ -52,11 +52,6 @@
 	max-width: 60rem;
 }
 
-.logos {
-	flex-wrap: wrap;
-	gap: 1.6rem;
-}
-
 .logos img {
 	display: block;
 	max-width: 100%;
@@ -66,15 +61,22 @@
 }
 
 .culture-logos {
-	display: flex;
-	align-items: center;
-	gap: 0.8rem;
+	flex-shrink: 0;
+	width: auto;
+}
+
+.culture-logos img {
+	display: block;
+	max-width: 100%;
+	width: auto;
+	height: 5rem;
+	object-fit: contain;
 }
 
 .grant {
-	max-width: 48rem;
 	font-size: 1.1rem;
-	line-height: 1.8em;
+	line-height: 1.5em;
+	width: auto;
 }
 
 @media (min-width: 640px) {
@@ -84,10 +86,6 @@
 
 	.inner {
 		padding: 5.6rem 0 9.6rem;
-	}
-
-	.grant {
-		max-width: 58rem;
 	}
 }
 

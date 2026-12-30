@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { DOMParser, XMLSerializer, type Element } from "@xmldom/xmldom";
 import sharp from "sharp";
@@ -8,7 +8,7 @@ import { PROGRAM_2027 } from "../src/content/program-2027";
 type Session = (typeof PROGRAM_2027)[number]["sessions"][number];
 
 const promoDir = join(__dirname, "..", "promo");
-const template = readFileSync(join(promoDir, "promo.svg"), "utf8");
+const template = readFileSync(join(__dirname, "promo.svg"), "utf8");
 const windowsInkscape = join(process.env.ProgramFiles ?? "C:\\Program Files", "Inkscape", "bin", "inkscape.com");
 const inkscapeCli = process.platform === "win32" && existsSync(windowsInkscape) ? windowsInkscape : "inkscape";
 const svg = "http://www.w3.org/2000/svg";
@@ -103,6 +103,7 @@ async function generate(date: string, { time, title, speakers, host, teaser }: S
 }
 
 async function main() {
+	mkdirSync(promoDir, { recursive: true });
 	for (const { date, sessions } of PROGRAM_2027) {
 		for (const session of sessions) await generate(date, session);
 	}
