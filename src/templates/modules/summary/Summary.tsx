@@ -45,8 +45,13 @@ export const Summary = () => {
 								<div className={styles.sessions}>
 									{sessions.map((session, sessionIndex) => (
 										<div className={styles.session} key={`${session.title}-${sessionIndex}`}>
+											{"note" in session && session.note && (
+												<Text as="p" size="small">
+													{session.note}
+												</Text>
+											)}
 											<Text as="p" size="small" bold transform="uppercase" className={styles.time}>
-												{session.slot} - {session.time}
+												{session.slot} - {session.time}, {session.place}
 											</Text>
 											<Heading as="h4" size="small" font="secondary" className={styles.sessionTitle}>
 												{session.title}

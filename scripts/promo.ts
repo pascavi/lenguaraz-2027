@@ -5,20 +5,29 @@ import { DOMParser, XMLSerializer, type Element } from "@xmldom/xmldom";
 import sharp from "sharp";
 import { PROGRAM_2027 } from "../src/content/program-2027";
 
-type Session = (typeof PROGRAM_2027)[number]["sessions"][number];
+type Session = (typeof PROGRAM_2027)[number]["sessions"][number] & { host?: string };
 
 const promoDir = join(__dirname, "..", "promo");
-const template = readFileSync(join(__dirname, "promo.svg"), "utf8");
+const templates = {
+	"promo.svg": readFileSync(join(__dirname, "promo.svg"), "utf8"),
+	"promo_single.svg": readFileSync(join(__dirname, "promo_single.svg"), "utf8")
+};
 const windowsInkscape = join(process.env.ProgramFiles ?? "C:\\Program Files", "Inkscape", "bin", "inkscape.com");
 const inkscapeCli = process.platform === "win32" && existsSync(windowsInkscape) ? windowsInkscape : "inkscape";
 const svg = "http://www.w3.org/2000/svg";
+const placeholderPortrait = Buffer.from(`<svg xmlns="${svg}" width="1000" height="1000" viewBox="0 0 100 100">
+	<rect width="100" height="100" fill="#ddd"/>
+	<circle cx="50" cy="36" r="20" fill="#777"/>
+	<path d="M10 100a40 38 0 0 1 80 0Z" fill="#777"/>
+</svg>`);
 const inkscape = "http://www.inkscape.org/namespaces/inkscape";
 const sodipodi = "http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd";
 
-// Portrait bounds in each clip path's local coordinates.
-const slots = [
-	{ image: "image1-3", group: "g39", label: "tspan9", x: 17, y: -26, width: 142, height: 141 },
-	{ image: "image1-6", group: "g40", label: "tspan9-0", x: 116, y: 42, width: 139, height: 141 }
+const singleSlot = { image: "image1-2", group: "g40", label: "tspan9-0", bounds: {} };
+// Override portrait bounds in each double portrait's local clip coordinates.
+const doubleSlots = [
+	{ image: "image1-3", group: "g39", label: "tspan9", bounds: { x: 17, y: -26, width: 142, height: 141 } },
+	{ image: "image1-6", group: "g40", label: "tspan9-0", bounds: { x: 116, y: 42, width: 139, height: 141 } }
 ];
 
 function wrap(text: string, limit: number) {
@@ -46,13 +55,16 @@ function setLines(text: Element, lines: string[], x: number, y: number, size: nu
 	}
 }
 
-async function generate(date: string, { time, title, speakers, host, teaser }: Session) {
+async function generate(date: string, { time, title, speakers, host, teaser, place }: Session) {
+	const single = speakers.length === 1;
+	const template = single ? "promo_single.svg" : "promo.svg";
+	const slots = single ? [singleSlot] : doubleSlots;
 	if (speakers.length > slots.length) throw new Error(`Not enough portrait slots for ${title}`);
 	const name = `promo-${date.toLowerCase().replace(" ", "-")}-${time.replace(":", "")}`;
-	const doc = new DOMParser().parseFromString(template, "image/svg+xml");
+	const doc = new DOMParser().parseFromString(templates[template], "image/svg+xml");
 	function field(id: string) {
 		const element = doc.getElementById(id);
-		if (!element) throw new Error(`Missing #${id} in promo.svg`);
+		if (!element) throw new Error(`Missing #${id} in ${template}`);
 		return element;
 	}
 
@@ -61,9 +73,10 @@ async function generate(date: string, { time, title, speakers, host, teaser }: S
 	field("svg1").setAttributeNS(sodipodi, "sodipodi:docname", `${name}.svg`);
 	field("svg1").setAttributeNS(inkscape, "inkscape:export-filename", `${name}.png`);
 	field("tspan3").textContent = `${date}. ${time}h`;
+	field("tspan3-4").textContent = place.length < 8 ? `${place}, Murcia` : place;
 	field("tspan99").textContent = `Modera: ${host}`;
 	field("g12-3").removeAttribute("transform");
-	const lines = wrap(`"${title}"`, 23);
+	const lines = wrap(`${title}`, 26);
 	setLines(field("text4-6"), lines, 272.9, 62, lines.length > 2 ? 8 : 9.5, "end", 600);
 
 	for (const [index, slot] of slots.entries()) {
@@ -75,19 +88,22 @@ async function generate(date: string, { time, title, speakers, host, teaser }: S
 			continue;
 		}
 		field(slot.label).textContent = speaker.name;
-		const photo = await sharp(join(__dirname, "..", "public", "images", speaker.picture))
+		const portraitPath = join(__dirname, "..", "public", "images", speaker.picture);
+		const hasPortrait = existsSync(portraitPath);
+		if (!hasPortrait) console.warn(`${name}: missing ${speaker.picture}; using a placeholder for ${speaker.name}.`);
+		const photo = await sharp(hasPortrait ? portraitPath : placeholderPortrait)
 			.autoOrient()
 			.grayscale()
 			.jpeg({ quality: 95 })
 			.toBuffer();
 		image.removeAttributeNS(inkscape, "export-filename");
 		image.setAttributeNS("http://www.w3.org/1999/xlink", "xlink:href", `data:image/jpeg;base64,${photo.toString("base64")}`);
-		for (const key of ["x", "y", "width", "height"] as const) image.setAttribute(key, String(slot[key]));
+		for (const [key, value] of Object.entries(slot.bounds)) image.setAttribute(key, String(value));
 		image.setAttribute("preserveAspectRatio", "xMidYMid slice");
 	}
 
-	if (speakers.length < 2) layer.removeChild(field("path38-1-5-8-5-8-7-5-2"));
 	if (!speakers.length) {
+		layer.removeChild(field("path38-1-5-8-5-8-7-5-2"));
 		const text = doc.createElementNS(svg, "text");
 		text.setAttribute("id", "teaser");
 		setLines(text, wrap(teaser, 40), 28, 135, 9, "start", 400);

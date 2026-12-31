@@ -16,25 +16,37 @@ export const Program = () => {
 					day.sessions.map((session, j) => (
 						<Flex as="article" className={styles.session} cols={{ sm: 12, lg: 6 }} direction="column" gap="24" key={`${i}-${j}`}>
 							<Flex justify="between">
-								<Text as="p" size="small" bold transform="uppercase" className={styles.time}>
-									{day.day} {day.date} - {session.time}
-								</Text>
+								<Flex direction="column" gap="4">
+									<Text as="p" size="small" bold transform="uppercase" className={styles.time}>
+										{day.day} {day.date} - {session.time}
+									</Text>
+									<Text as="p" size="small">
+										{session.place}
+									</Text>
+								</Flex>
 								<Text as="span" size="tiny" transform="uppercase" bold className={styles.phase}>
 									{day.phase}
 								</Text>
 							</Flex>
-							<Flex as="header" direction={{ sm: "column", md: "row" }} gap="32">
+							<Flex as="header" direction={{ sm: "column", md: "row" }} gap={{ sm: "16", md: "32" }}>
 								<Flex direction="column" gap="24" flexGrow="1">
-									<Flex direction="column" gap="4">
+									<Flex direction="column" gap="8">
 										<Heading as="h2" size="medium" font="secondary">
 											{session.title}
 										</Heading>
-										<Text as="p" size="regular" className={styles.speakersList}>
-											{session.speakers.map(speaker => speaker.name).join(", ")}
-										</Text>
+										<Flex direction="column" gap="4">
+											<Text as="p" size="regular" className={styles.speakersList}>
+												{session.speakers.map(speaker => speaker.name).join(", ")}
+											</Text>
+											{session.host && (
+												<Text as="p" size="xsmall">
+													Modera: {session.host}
+												</Text>
+											)}
+										</Flex>
 									</Flex>
 								</Flex>
-								<Flex as="ul" className={styles.speakers} gap="12" flexGrow="0" align="start">
+								<Flex as="ul" className={styles.speakers} gap="12" flexGrow="0" align="start" justify={{ sm: "start", md: "end" }}>
 									{session.speakers.map((speaker, speakerIndex) => (
 										<li className={styles.speaker} key={`${speaker.name}-${speakerIndex}`}>
 											<img src={`/images/authors/${speaker.picture}`} alt="" width={400} height={400} loading="lazy" />

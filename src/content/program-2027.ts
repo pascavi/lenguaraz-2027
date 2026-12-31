@@ -1,37 +1,57 @@
 export const PROGRAM_2027 = [
 	{
-		day: "Sábado",
-		date: "30 Ene",
-		phase: "Presentación",
+		day: "Viernes",
+		date: "29 Ene",
+		phase: "Prólogo",
 		sessions: [
 			{
-				title: "Voces fronterizas: poesía y memoria",
+				title: "La libertad se escribe en muchos idiomas",
 				slot: "tarde",
 				time: "18:00",
-				teaser: "Maram el Masri y M. Ángeles Carnacea conversan sobre los poemas nacidos de la memoria, la lengua y las experiencias que cruzan fronteras, identidades y generaciones.",
-				host: "Constanza Sánchez",
+				teaser: "Diálogo sobre la obra de Frantz Fanon con Ramón Grosfoguel, sociólogo puertorriqueño especialista en decolonialidad, y Diego Morollón, especialista en filosofía latinoamericana y profesor de filosofía.",
+				host: "Jorge Ollero",
 				speakers: [
-					{ name: "Maram el Masri", picture: "maram-el-masri.jpg" },
-					{ name: "M. Ángeles Carnacea", picture: "m-angeles-carnacea.jpg" }
-				]
+					{ name: "Ramón Grosfoguel", picture: "ramon-grosfoguel.jpg" },
+					{ name: "Diego Morollón", picture: "diego-morollon.jpg" }
+				],
+				place: "Cafetería Ítaca",
+				city: "Murcia"
+			}
+		]
+	},
+	{
+		day: "Sábado",
+		date: "30 Ene",
+		phase: "Prólogo",
+		sessions: [
+			{
+				title: "El alma de la poesía conoce todas las lenguas",
+				slot: "tarde",
+				time: "18:00",
+				teaser: "Diálogo y recital de poesía con Maram al-Masri, escritora y poetisa sirio-francesa.",
+				host: "Laura Galián",
+				speakers: [{ name: "Maram al-Masri", picture: "maram-el-masri.jpg" }],
+				place: "MUBAM"
 			}
 		]
 	},
 	{
 		day: "Jueves",
 		date: "4 Feb",
-		phase: "Prólogo",
+		phase: "Presentación",
 		sessions: [
 			{
-				title: "Reestructuración territorial y desigualdad social",
+				note: "17:15 Presentación del festival",
+				title: "Influencia de la literatura francesa en la española",
 				slot: "tarde",
-				time: "17:00",
-				teaser: "Una reflexión sobre cómo las decisiones territoriales profundizan las brechas sociales y afectan a comunidades concretas, con propuestas para entender la desigualdad desde sus relaciones espaciales y políticas.",
-				host: "Constanza Sánchez",
+				time: "17:30",
+				teaser: "Dialogan Pedro Baños, profesor de Filología Francesa en la Universidad de Murcia, y Carmen Pujante, catedrática de Teoría de la Literatura y Literatura Comparada y decana de la Facultad de Letras de la Universidad de Murcia.",
+				host: "Alfonso Saura",
 				speakers: [
 					{ name: "Pedro Baños", picture: "pedro-banos.jpg" },
 					{ name: "Carmen Pujante", picture: "carmen-pujante.jpg" }
-				]
+				],
+				place: "MUBAM"
 			}
 		]
 	},
@@ -41,15 +61,13 @@ export const PROGRAM_2027 = [
 		phase: "Nudo",
 		sessions: [
 			{
-				title: "Filosofía para mirar de cerca",
+				title: "Henri Michaux: a propósito de un viajero mental",
 				slot: "tarde",
-				time: "17:00",
-				teaser: "Una conversación sobre el valor de observar con atención la vida cotidiana, las dudas y los gestos que habitamos, para recuperar una filosofía cercana, crítica y capaz de orientarnos.",
-				host: "Constanza Sánchez",
-				speakers: [
-					{ name: "Juan Arnau", picture: "juan-arnau.jpg" },
-					{ name: "Jorge Ollero", picture: "jorge-ollero.jpg" }
-				]
+				time: "17:30",
+				teaser: "Juan Arnau, filósofo y escritor, profesor de Filosofía en la Universidad Complutense de Madrid.",
+				host: "Jorge Ollero",
+				speakers: [{ name: "Juan Arnau", picture: "juan-arnau.jpg" }],
+				place: "MUBAM"
 			}
 		]
 	},
@@ -59,34 +77,38 @@ export const PROGRAM_2027 = [
 		phase: "Nudo",
 		sessions: [
 			{
-				title: "Pequeñas historias, grandes mundos",
+				title: "Palabras que sanan. Literatura y justicia restaurativa",
 				slot: "mañana",
-				time: "12:00",
-				teaser: "Una propuesta para acercar a los más pequeños al placer de escuchar, imaginar y crear historias a través del juego, las palabras y la lectura compartida.",
-				host: "Constanza Sánchez",
-				speakers: []
+				time: "11:00",
+				teaser: "Diálogo sobre literatura y justicia restaurativa. Laura Ibáñez, jurista hispanobelga y participante en proyectos de justicia restaurativa en prisión.",
+				host: "Jorge Ollero",
+				speakers: [{ name: "Laura Ibáñez", picture: "laura-ibanez.jpg" }],
+				place: "Centro Penitenciario Murcia II"
 			},
 			{
-				title: "La literatura que habita el cuerpo",
+				title: "Encuentro literario",
 				slot: "tarde",
 				time: "17:30",
-				teaser: "Maylis de Kerangal y Miguel Ángel Hernández exploran cómo la literatura convierte el cuerpo, las emociones y las experiencias individuales en imágenes capaces de abrir nuevas formas de mirar el mundo.",
-				host: "Constanza Sánchez",
+				endTime: "18:45",
+				teaser: "Maylis de Kerangal, escritora francesa y autora de Día de mareas.",
 				speakers: [
 					{ name: "Maylis de Kerangal", picture: "maylis-de-kerangal.jpg" },
 					{ name: "Miguel Ángel Hernández", picture: "miguel-angel-hernandez.jpg" }
-				]
+				],
+				place: "MUBAM"
 			},
 			{
-				title: "Escribir el presente",
+				title: "Entre escritoras, lenguas y memorias",
 				slot: "tarde",
 				time: "18:45",
-				teaser: "Azahara Palomeque y Marta Carnicero conversan sobre el oficio de escribir hoy: entre la memoria, la lengua, la realidad cotidiana y las preguntas que atraviesan a una nueva generación de lectoras y lectores.",
-				host: "Constanza Sánchez",
+				endTime: "20:00",
+				teaser: "Diálogo con Marta Carnicero, escritora, ingeniera, profesora y autora de Matrioskas, y Azahara Palomeque, escritora, pensadora, poeta, traductora y autora de Pueblo Blanco Azul.",
+				host: "Manuel Madrid",
 				speakers: [
-					{ name: "Azahara Palomeque", picture: "azahara-palomeque.jpg" },
-					{ name: "Marta Carnicero", picture: "marta-carnicero.jpg" }
-				]
+					{ name: "Marta Carnicero", picture: "marta-carnicero.jpg" },
+					{ name: "Azahara Palomeque", picture: "azahara-palomeque.jpg" }
+				],
+				place: "MUBAM"
 			}
 		]
 	},
@@ -96,15 +118,16 @@ export const PROGRAM_2027 = [
 		phase: "Desenlace",
 		sessions: [
 			{
-				title: "Democracia, memoria y responsabilidad",
+				title: "Quel avenir pour l'Europe?",
 				slot: "mañana",
 				time: "12:00",
-				teaser: "Sami Naïr y Mariola Urrea reflexionan sobre el presente democrático desde la memoria histórica, la ciudadanía y los desafíos que marcan el horizonte político de las próximas generaciones.",
+				teaser: "Conversación sobre los desafíos actuales de Europa y sobre los motivos para la esperanza con Sami Naïr, autor de Europa encadenada, y Mariola Urrea, autora de Tomar partido.",
 				host: "Constanza Sánchez",
 				speakers: [
 					{ name: "Sami Naïr", picture: "sami-nair.jpg" },
 					{ name: "Mariola Urrea", picture: "mariola-urrea.jpg" }
-				]
+				],
+				place: "MUBAM"
 			}
 		]
 	}

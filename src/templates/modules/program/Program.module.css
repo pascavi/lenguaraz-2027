@@ -12,7 +12,7 @@
 }
 
 .phase {
-	align-self: flex-end;
+	align-self: flex-start;
 	padding: 0.6rem 1rem;
 	border-radius: 999px;
 	background: var(--lg-surface-cold-background);
@@ -37,7 +37,6 @@
 	list-style: none;
 	padding: 0;
 	min-height: 8rem;
-	min-width: 16rem;
 }
 
 .session {

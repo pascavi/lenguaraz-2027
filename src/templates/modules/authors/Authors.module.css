@@ -34,6 +34,10 @@
 	color: #555;
 }
 
+.author-name {
+	line-height: 1.2;
+}
+
 @media (min-width: 768px) {
 	.heading {
 		width: min-content;

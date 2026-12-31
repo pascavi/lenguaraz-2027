@@ -28,7 +28,7 @@ export const Highlights = () => {
 							</Heading>
 							<Flex direction="column" gap="8">
 								<Text as="p" size="regular">
-									Lenguaraz 2027 se celebrará del <b>4 al 7 de febrero</b> en el Museo de Bellas Artes de Murcia (MUBAM).
+									Lenguaraz 2027 se celebrará del <b>29 de enero al 7 de febrero</b> en el Museo de Bellas Artes de Murcia (MUBAM).
 								</Text>
 								<Text as="p" size="regular">
 									Cada edición de Lenguaraz tiene una lengua como protagonista, esta segunda edición estará dedicada al{" "}
@@ -49,12 +49,11 @@ export const Highlights = () => {
 						</Flex>
 
 						<Heading as="p" size="large" font="secondary">
-							4 al 7 de Feb.
-							<br />
-							en el MUBAM
+							29 de Enero al
+							<br />7 de Febrero
 						</Heading>
 						<Text as="p" size="small">
-							Calle Obispo Frutos, 12, Murcia
+							Museo de Bellas Artes de Murcia (MUBAM)
 						</Text>
 						<a
 							className={styles["hollow-button"]}

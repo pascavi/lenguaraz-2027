@@ -1,8 +1,8 @@
 :HL["/_next/static/chunks/05l8se-i6d04t.css","style"]
-:HL["/_next/static/chunks/2po75_viu1ugb.css","style"]
+:HL["/_next/static/chunks/0f_2sy1o-qpax.css","style"]
 :HL["/fonts/poppins.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/poppins-semibold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/fraunces.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"el-festival","h":96,"c":"$Q2"}]]
-0:{"b":"p6ohSTqSPhvy1NgDjfSXi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WnXt5ZGJUjP7oiBK0IO3O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

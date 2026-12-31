@@ -4,8 +4,8 @@
 	"private": true,
 	"scripts": {
 		"dev": "next dev",
-		"promo": "tsx scripts/generate.ts",
-		"thumbnails": "tsx scripts/author-thumbnails.ts",
+		"promo": "tsx scripts/promo.ts",
+		"thumbnails": "tsx scripts/thumbnails.ts",
 		"tokens": "npx style-dictionary build -c src/styles/style-dictionary.mjs --verbose",
 		"storybook": "storybook dev -p 6006",
 		"build-storybook": "storybook build",

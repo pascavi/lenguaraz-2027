@@ -19,8 +19,8 @@ export const Authors = () => {
 						as="ul"
 						className={styles["authors-grid"]}
 						cols={{ sm: 2, md: 3, lg: 5, xl: 6 }}
-						gap={{ sm: 24, md: 20, lg: 20 }}
-						rowsGap={{ sm: 32, md: 32, lg: 32 }}
+						gap={{ sm: 24, md: 20, lg: 16 }}
+						rowsGap={{ sm: 32, md: 32, lg: 24 }}
 						aria-label="Autores invitados"
 					>
 						{AUTHORS_2027.map((author, index) => (
@@ -34,8 +34,8 @@ export const Authors = () => {
 										loading="lazy"
 									/>
 								</div>
-								<Flex direction="column" gap="4">
-									<Text as="p" size="small" bold>
+								<Flex direction="column" gap="8">
+									<Text as="p" size="small" bold className={styles["author-name"]}>
 										{author.name}
 									</Text>
 									<Text as="p" size="xsmall" className={styles["author-title"]}>
