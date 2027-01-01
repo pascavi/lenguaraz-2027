@@ -7,8 +7,8 @@ export const Program = () => {
 		<Flex as="section" id="program" className={styles.program} direction="column" gap={{ sm: 32, md: 56 }}>
 			<RichText>
 				<p>
-					Del 4 al 7 de febrero de 2027, <b>Lenguaraz</b> propone cuatro jornadas dedicadas a la literatura francesa y a conversaciones
-					sobre el territorio, la desigualdad social, la memoria, las poéticas del cuerpo y el futuro de la democracia.
+					Del 29 de enero al 7 de febrero de 2027, <b>Lenguaraz</b> propone cuatro jornadas dedicadas a la literatura francesa y a
+					conversaciones sobre el territorio, la desigualdad social, la memoria, las poéticas del cuerpo y el futuro de la democracia.
 				</p>
 			</RichText>
 			<Grid cols={{ sm: 1, lg: 2 }} gap={{ sm: 24, lg: 32, xl: 48 }}>

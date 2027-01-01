@@ -3,9 +3,9 @@ import { DetailsPage, Program } from "@/templates";
 const Page = () => {
 	return (
 		<>
-			<title>Programa | Festival de literatura Lenguaraz</title>
+			<title>Programa del Festival de literatura Lenguaraz</title>
 			<meta name="description" content="Programa de actividades y encuentros del Festival de literatura Lenguaraz." />
-			<DetailsPage pathname="/el-programa" title="El programa" label="Segunda edición - FEB. 2027">
+			<DetailsPage pathname="/el-programa" title="El programa" label="Segunda edición - 2027">
 				<Program />
 			</DetailsPage>
 		</>

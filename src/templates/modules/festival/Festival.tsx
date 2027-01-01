@@ -44,9 +44,9 @@ export const Festival = () => {
 				</p>
 				<h2>Febrero 2027, el francés</h2>
 				<p>
-					La segunda edición de <b>Lenguaraz</b> se celebrará del 4 al 7 de febrero de 2027 en el Museo de Bellas Artes de Murcia (MUBAM),
-					con el francés como lengua protagonista. Serán cuatro días para conversar sobre territorio y desigualdad social, filosofía,
-					poéticas del cuerpo y la memoria, escrituras para habitar el presente y el futuro de la democracia.
+					La segunda edición de <b>Lenguaraz</b> se celebrará del 29 de enero al 7 de febrero de 2027 en el Museo de Bellas Artes de Murcia
+					(MUBAM), con el francés como lengua protagonista. Serán cuatro días para conversar sobre territorio y desigualdad social,
+					filosofía, poéticas del cuerpo y la memoria, escrituras para habitar el presente y el futuro de la democracia.
 				</p>
 				<p>
 					Nos acompañarán, entre otras voces, Maram El Musri, Azahara Palomeque, Marta Carnicero, Miguel Ángel Hernández, Juan Arnau y Sami

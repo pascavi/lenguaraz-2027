@@ -74,7 +74,12 @@ async function generate(date: string, { time, title, speakers, host, teaser, pla
 	field("svg1").setAttributeNS(inkscape, "inkscape:export-filename", `${name}.png`);
 	field("tspan3").textContent = `${date}. ${time}h`;
 	field("tspan3-4").textContent = place.length < 8 ? `${place}, Murcia` : place;
-	field("tspan99").textContent = `Modera: ${host}`;
+	field("tspan99").textContent = host ? `Modera: ${host}` : "";
+	if (!host) {
+		const footer = field("g42");
+		// Align the last speaker with the unused moderator baseline.
+		footer.setAttribute("transform", `${footer.getAttribute("transform")} translate(0, 11.69)`);
+	}
 	field("g12-3").removeAttribute("transform");
 	const lines = wrap(`${title}`, 26);
 	setLines(field("text4-6"), lines, 272.9, 62, lines.length > 2 ? 8 : 9.5, "end", 600);

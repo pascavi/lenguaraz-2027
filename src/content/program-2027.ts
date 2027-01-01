@@ -41,10 +41,9 @@ export const PROGRAM_2027 = [
 		phase: "Presentación",
 		sessions: [
 			{
-				note: "17:15 Presentación del festival",
 				title: "Influencia de la literatura francesa en la española",
 				slot: "tarde",
-				time: "17:30",
+				time: "17:00",
 				teaser: "Dialogan Pedro Baños, profesor de Filología Francesa en la Universidad de Murcia, y Carmen Pujante, catedrática de Teoría de la Literatura y Literatura Comparada y decana de la Facultad de Letras de la Universidad de Murcia.",
 				host: "Alfonso Saura",
 				speakers: [
@@ -63,7 +62,7 @@ export const PROGRAM_2027 = [
 			{
 				title: "Henri Michaux: a propósito de un viajero mental",
 				slot: "tarde",
-				time: "17:30",
+				time: "17:00",
 				teaser: "Juan Arnau, filósofo y escritor, profesor de Filosofía en la Universidad Complutense de Madrid.",
 				host: "Jorge Ollero",
 				speakers: [{ name: "Juan Arnau", picture: "juan-arnau.jpg" }],
